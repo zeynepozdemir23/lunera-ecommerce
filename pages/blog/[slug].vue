@@ -1,0 +1,2 @@
+<script setup lang="ts">import {articles} from '~/utils/articles';const article=articles.find(a=>a.slug===useRoute().params.slug);if(!article)throw createError({statusCode:404,statusMessage:'Yazı bulunamadı'});usePageSeo(article.title)</script>
+<template><article v-if="article" class="container info-article"><Breadcrumb :items="[{label:'Jurnal',to:'/blog'},{label:article.title}]"/><h1>{{article.title}}</h1><ProductImage :index="article.image" :label="article.title"/><p>{{article.body}}</p><TextLink to="/blog">Diğer yazılar</TextLink></article></template>

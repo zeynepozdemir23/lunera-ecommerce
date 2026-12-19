@@ -1,0 +1,2 @@
+<script setup lang="ts">import {articles} from '~/utils/articles';usePageSeo('Lunera Jurnal')</script>
+<template><section class="container content-page"><SectionTitle title="Lunera Jurnal" subtitle="Mücevher rehberleri ve stil fikirleri"/><div class="collection-grid"><CategoryTile v-for="a in articles" :key="a.slug" :image="a.image" :name="a.title" :to="'/blog/'+a.slug"/></div></section></template>
