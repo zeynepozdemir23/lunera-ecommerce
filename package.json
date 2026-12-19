@@ -1,0 +1,37 @@
+{
+  "name": "lunera-jewellery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 0.0.0.0",
+    "api": "node --import tsx server-api/index.ts",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "start": "concurrently -k \"npm run api\" \"npm run dev\"",
+    "audit:links": "node scripts/audit-links.mjs"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "^12.6.0",
+    "lucide-vue-next": "^0.468.0",
+    "nuxt": "3.20.2",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.25",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.5"
+  }
+}
