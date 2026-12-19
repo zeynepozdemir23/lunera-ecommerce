@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "sezon",
+    "name": "Sezon Fırsatları",
+    "description": "Seçili tasarımlarda özel fiyatlar.",
+    "image": 0
+  },
+  {
+    "slug": "hediye",
+    "name": "Hediye Seçkisi",
+    "description": "Sevdiklerinize küçük mutluluklar.",
+    "image": 1
+  }
+]

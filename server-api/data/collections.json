@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "image": 0,
+    "description": "Aurora koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "verdant",
+    "name": "Verdant",
+    "image": 1,
+    "description": "Verdant koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "celeste",
+    "name": "Celeste",
+    "image": 3,
+    "description": "Celeste koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "heritage",
+    "name": "Heritage",
+    "image": 4,
+    "description": "Heritage koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "minimal",
+    "name": "Minimal",
+    "image": 2,
+    "description": "Minimal koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "royal",
+    "name": "Royal",
+    "image": 10,
+    "description": "Royal koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "monte",
+    "name": "Monte Zincir",
+    "image": 11,
+    "description": "Monte Zincir koleksiyonu: kendinize ait bir ışıltı."
+  },
+  {
+    "slug": "geometri",
+    "name": "Geometri",
+    "image": 6,
+    "description": "Geometri koleksiyonu: kendinize ait bir ışıltı."
+  }
+]
