@@ -1,0 +1,2 @@
+<script setup lang="ts">import {Minus,Plus} from 'lucide-vue-next';defineProps<{value:number;max:number}>();const emit=defineEmits<{change:[number]}>()</script>
+<template><div class="qty"><IconButton label="Azalt" :disabled="value<=1" @click="emit('change',value-1)"><Minus :size="15"/></IconButton><span>{{value}}</span><IconButton label="Artır" :disabled="value>=max" @click="emit('change',value+1)"><Plus :size="15"/></IconButton></div></template>
