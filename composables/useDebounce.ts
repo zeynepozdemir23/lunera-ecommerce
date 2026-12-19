@@ -1,0 +1,1 @@
+export function useDebounce<T>(source:Ref<T>,delay=250){const value=ref(source.value) as Ref<T>;let timer:ReturnType<typeof setTimeout>;watch(source,v=>{clearTimeout(timer);timer=setTimeout(()=>value.value=v,delay)});onScopeDispose(()=>clearTimeout(timer));return value}

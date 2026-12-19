@@ -1,0 +1,1 @@
+export function usePageSeo(title:MaybeRefOrGetter<string>,description:MaybeRefOrGetter<string>='Lunera mücevher koleksiyonları ve özgün alışveriş deneyimi.'){useSeoMeta({title:()=>toValue(title)+' | Lunera',description:()=>toValue(description),ogTitle:()=>toValue(title)+' | Lunera',ogDescription:()=>toValue(description),ogType:'website'})}
