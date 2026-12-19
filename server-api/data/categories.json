@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "yuzuk",
+    "name": "Yüzük",
+    "image": 0,
+    "description": "Yüzük tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "kolye",
+    "name": "Kolye",
+    "image": 1,
+    "description": "Kolye tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "kupe",
+    "name": "Küpe",
+    "image": 2,
+    "description": "Küpe tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "bileklik",
+    "name": "Bileklik",
+    "image": 3,
+    "description": "Bileklik tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "bilezik",
+    "name": "Bilezik",
+    "image": 4,
+    "description": "Bilezik tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "halhal",
+    "name": "Halhal",
+    "image": 5,
+    "description": "Halhal tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "erkek",
+    "name": "Erkek",
+    "image": 6,
+    "description": "Erkek tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "cocuk",
+    "name": "Çocuk",
+    "image": 7,
+    "description": "Çocuk tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "alyans",
+    "name": "Alyans",
+    "image": 8,
+    "description": "Alyans tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "tektas",
+    "name": "Tektaş",
+    "image": 0,
+    "description": "Tektaş tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "dugun-seti",
+    "name": "Düğün Seti",
+    "image": 10,
+    "description": "Düğün Seti tasarımlarımızı keşfedin."
+  },
+  {
+    "slug": "zincir",
+    "name": "Zincir",
+    "image": 11,
+    "description": "Zincir tasarımlarımızı keşfedin."
+  }
+]
