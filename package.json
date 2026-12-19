@@ -12,7 +12,8 @@
     "typecheck": "nuxt typecheck",
     "test": "node --import tsx --test tests/*.test.mjs",
     "start": "concurrently -k \"npm run api\" \"npm run dev\"",
-    "audit:links": "node scripts/audit-links.mjs"
+    "audit:links": "node scripts/audit-links.mjs",
+    "preview:static": "node scripts/serve-static.mjs"
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.3",

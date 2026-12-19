@@ -111,3 +111,6 @@ GitHub/GitLab'da özel repo açıp öğretim üyesine erişim verin. Siteyi tica
 - Yönetilen tarayıcı önizlemesinde ilk deneme 503 verdi; tüm UI akış ve breakpoint'ler gerçek tarayıcıda doğrulanmadan teslim edilmemelidir.
 - Demo video çekim planı vardır, gerçek ekran kaydı henüz hazırlanmadı. GitHub'a aktarım ve öğretim üyesi paylaşımı öğrenci hesabından gerekir.
 - Öğrencinin savunma öncesi kodu incelemesi ve kendi düzenlemelerini AI-LOG'a kaydetmesi gereklidir.
+
+### Hızlı statik önizleme
+Generate sonrası `npm run preview:static` ile http://localhost:4173. Ayrı statik demo arşivi varsa onu çıkarıp `node serve.mjs public` çalıştırın; paket kurulumu gerekmez. Statik demo Express/Firebase sunucu işlevlerini canlı kullanmaz; teslim için Nuxt kaynak arşivini kullanın.
