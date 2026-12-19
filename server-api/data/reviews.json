@@ -1,0 +1,20 @@
+[
+  {
+    "id": "r1",
+    "productId": "LUN-0001",
+    "productName": "Işıltı Pırlanta Yüzük",
+    "rating": 5,
+    "comment": "Zarif ve çok şık bir tasarım.",
+    "author": "Deniz A.",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "r2",
+    "productId": "LUN-0002",
+    "productName": "Sonsuz Altın Yüzük",
+    "rating": 4,
+    "comment": "Hediye paketi çok güzel.",
+    "author": "Elif K.",
+    "date": "2026-12-05"
+  }
+]

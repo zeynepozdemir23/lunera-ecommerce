@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Lunera Örnek Mağaza Nişantaşı",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "address": "Örnek Tasarım Caddesi",
+    "hours": "10:00 – 20:00"
+  },
+  {
+    "name": "Lunera Örnek Mağaza Alsancak",
+    "city": "İzmir",
+    "district": "Konak",
+    "address": "Örnek Kordon Sokak",
+    "hours": "10:00 – 20:00"
+  },
+  {
+    "name": "Lunera Örnek Mağaza Çankaya",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Örnek Mücevher Caddesi",
+    "hours": "10:00 – 20:00"
+  },
+  {
+    "name": "Lunera Örnek Mağaza Nilüfer",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "address": "Örnek Çarşı",
+    "hours": "10:00 – 20:00"
+  }
+]
