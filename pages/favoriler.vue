@@ -1,0 +1,2 @@
+<script setup lang="ts">const favorites=useFavoritesStore();usePageSeo('Favorilerim')</script>
+<template><section class="container content-page"><Breadcrumb :items="[{label:'Favorilerim'}]"/><h1>Favorilerim ({{favorites.items.length}})</h1><EmptyState v-if="!favorites.items.length" title="Favori ürününüz yok" description="Beğendiğiniz tasarımların kalp simgesine dokunun."/><ProductGrid v-else :products="favorites.items"/></section></template>
