@@ -1,0 +1,2 @@
+<script setup lang="ts">definePageMeta({layout:'account',middleware:'auth'});usePageSeo('Yorumlarım');const account=useAccountStore()</script>
+<template><h1>Yorumlarım</h1><EmptyState v-if="!account.reviews.length" title="Henüz yorum yapmadınız" description="Bir ürünü inceleyerek değerlendirme bırakın."/><article v-for="r in account.reviews" :key="r.id"><NuxtLink class="text-link" :to="'/urun/'+r.productId">{{r.productName}}</NuxtLink><ReviewCard :review="r"/></article></template>
