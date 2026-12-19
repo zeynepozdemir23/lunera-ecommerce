@@ -1,0 +1,1 @@
+<template><header class="simple-header"><NuxtLink to="/" class="brand">✧ LUNERA</NuxtLink><NuxtLink to="/sepet">Sepete dön</NuxtLink><span>Güvenli ödeme · Demo</span></header><main class="container checkout-layout"><slot/></main><GlobalOverlays/></template>
