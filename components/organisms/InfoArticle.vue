@@ -1,0 +1,2 @@
+<script setup lang="ts">import type {InfoPage} from '~/types';defineProps<{info:InfoPage}>()</script>
+<template><article class="container info-article"><Breadcrumb :items="[{label:info.title}]"/><div class="info-heading"><h1>{{info.title}}</h1><p>{{info.intro}}</p></div><section v-for="s in info.sections" :key="s.title"><h2>{{s.title}}</h2><p>{{s.text}}</p></section><div class="row"><TextLink to="/iletisim">İletişim</TextLink><TextLink to="/sss">Yardım</TextLink><TextLink to="/site-haritasi">Site haritası</TextLink></div></article></template>
