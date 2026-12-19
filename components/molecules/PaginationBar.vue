@@ -1,0 +1,2 @@
+<script setup lang="ts">defineProps<{page:number;pages:number}>();const emit=defineEmits<{change:[number]}>()</script>
+<template><nav v-if="pages>1" class="pagination" aria-label="Sayfalar"><BaseButton variant="outline" :disabled="page===1" @click="emit('change',page-1)">Önceki</BaseButton><button v-for="n in pages" :key="n" :aria-current="page===n?'page':undefined" :class="{'active':page===n}" @click="emit('change',n)">{{n}}</button><BaseButton variant="outline" :disabled="page===pages" @click="emit('change',page+1)">Sonraki</BaseButton></nav></template>

@@ -1,0 +1,2 @@
+<script setup lang="ts">import {ChevronRight} from 'lucide-vue-next';defineProps<{items:{label:string;to?:string}[]}>()</script>
+<template><nav class="crumb" aria-label="Sayfa yolu"><NuxtLink to="/">Ana Sayfa</NuxtLink><template v-for="(item,i) in items" :key="i"><ChevronRight :size="13"/><NuxtLink v-if="item.to" :to="item.to">{{item.label}}</NuxtLink><span v-else>{{item.label}}</span></template></nav></template>

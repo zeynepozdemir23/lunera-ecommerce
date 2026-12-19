@@ -1,0 +1,2 @@
+<script setup lang="ts">import {ShoppingBag} from 'lucide-vue-next';withDefaults(defineProps<{title:string;description:string;to?:string;action?:string}>(),{to:'/kategori/tumu',action:'Alışverişe başla'})</script>
+<template><div class="empty-state"><ShoppingBag :size="42" stroke-width="1"/><h2>{{title}}</h2><p>{{description}}</p><NuxtLink v-if="to" class="btn" :to="to">{{action}}</NuxtLink></div></template>
