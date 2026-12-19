@@ -1,0 +1,2 @@
+<script setup lang="ts">import {categoriesNav} from '~/utils/navigation';usePageSeo('Mücevher Kataloğu')</script>
+<template><section class="container content-page"><Breadcrumb :items="[{label:'Katalog'}]"/><SectionTitle title="Lunera Mücevher Kataloğu" subtitle="Altın, pırlanta, alyans ve düğün tasarımları"/><div class="collection-grid"><CategoryTile v-for="c in categoriesNav" :key="c.slug" :name="c.name" :image="c.image" :to="'/kategori/'+c.slug"/></div></section></template>

@@ -1,0 +1,2 @@
+<script setup lang="ts">import {giftLinks} from '~/utils/navigation';usePageSeo('Hediyeler')</script>
+<template><section class="container content-page"><Breadcrumb :items="[{label:'Hediyeler'}]"/><SectionTitle title="Hediye rehberi" subtitle="Her özel gün için unutulmaz bir ışıltı"/><div class="collection-grid"><CategoryTile v-for="(g,i) in giftLinks" :key="g[0]" :name="g[1]||''" :image="i" :to="'/hediye/'+g[0]"/></div></section></template>

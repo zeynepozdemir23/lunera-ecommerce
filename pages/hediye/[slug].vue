@@ -1,0 +1,2 @@
+<script setup lang="ts">import {giftLinks} from '~/utils/navigation';const slug=String(useRoute().params.slug);const gift=giftLinks.find(g=>g[0]===slug);if(!gift)throw createError({statusCode:404,statusMessage:'Hediye kategorisi bulunamadı'});const title=(gift?.[1]||'')+' Hediyeleri';usePageSeo(title)</script>
+<template><CatalogListing :title="title" description="Sevdikleriniz için özenle seçilmiş hediyeler." :initial="{gift:slug}"/></template>
