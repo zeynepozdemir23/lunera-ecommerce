@@ -1,0 +1,1 @@
+export function useCart(){const cart=useCartStore(),ui=useUiStore();return {cart,add:(...args:Parameters<typeof cart.add>)=>{cart.add(...args);ui.notify('Ürün sepetinize eklendi.');ui.drawer='cart'}}}
