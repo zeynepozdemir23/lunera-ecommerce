@@ -1,0 +1,1 @@
+<template><div class="auth-layout"><header><NuxtLink to="/" class="brand">✧ LUNERA<small>FINE JEWELLERY</small></NuxtLink></header><div class="auth-split"><div class="auth-visual"><h2>Her anınıza<br>bir ışıltı.</h2></div><section><slot/></section></div><footer>© 2026 Lunera · Eğitim projesi · <NuxtLink to="/iletisim">Yardım</NuxtLink></footer></div><GlobalOverlays/></template>
