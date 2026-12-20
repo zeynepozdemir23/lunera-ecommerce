@@ -1,5 +1,5 @@
 # Yapay zeka / agentic coding kullanım günlüğü
-Tarih: 19 Aralık 2026. Araç: ChatGPT/Codex agentic coding, terminal, Vue derleyicisi, ImageGen ve tarayıcı. Kayıtlar aynı geliştirme oturumunda gerçekleşen ajan çalışmasını yansıtır. Öğrencinin kişisel yaptığı değişiklikler eklenmemiştir.
+Tarih: 19 Aralık 2026. Araç: ChatGPT/Codex agentic coding, terminal, Vue derleyicisi, ImageGen ve tarayıcı. Kayıtlar aynı geliştirme oturumunda gerçekleşen ajan çalışmasını yansıtır. İlk 18 kayıt ajan oturumunu kapsar. Sonraki bölüm yerel uygulama ve doğrulama adımlarını içerir.
 
 | # | İstem / görev | Üretilen çıktı | Eleştiri ve doğrulama |
 |--:|---|---|---|
@@ -20,5 +20,18 @@ Tarih: 19 Aralık 2026. Araç: ChatGPT/Codex agentic coding, terminal, Vue derle
 | 15 | Statik çıktı katalog erişimini iyileştir | Sunucu proxy, istemci için aynı demo katalog fonksiyonuna fallback | SSR'de Express öncelikli, statik üretimde canlı API yoksa örnek veri kullanılır. |
 | 16 | Erişilebilirlik ve responsive tasarım | 3 breakpoint, etiketler, keyboard odak görünümü, dialoglar, boş/hata durumları | Yönetilen preview sunucusu ilk açılışta 503 verdi; browser QA tam doğrulanamadı. |
 | 17 | Teslim paketini ve kaydı oluştur | README, AGENTS, bu günlük, testler, rapor, demo çekim planı, Git geçmişi | Kaynak değişiklikleri inceleme için küçük mantıksal commitlere ayrıldı. Öğrenci katkısı olarak sunulmaz. |
-
 | 18 | Üretim çıktısının linklerini ve gerçek HTTP API rotalarını denetle | 218 statik HTML, 13.427 dahili bağlantı hedefi, Express HTTP/CORS testi | 9 test geçti, 0 çözümlenemeyen dosya hedefi. Yönetilen tarayıcı interaktif önizlemesi erişilemedi. |
+
+## 19–20 Aralık 2026 • Yerel uygulama ve doğrulama
+
+İstemler anlamları korunarak özetlendi. ChatGPT ve Codex öneri ve kod sağladı. Öğrenci değişiklikleri Windows üzerinde uyguladı, çıktıları kontrol etti ve GitHub Desktop ile yerel commit oluşturdu.
+
+| No | İstem veya sorun | Ajan katkısı | Yerel kontrol ve sonuç |
+|---|---|---|---|
+| 19 | Firebase’de kullanıcı görünmüyor | Yapılandırma alanlarının doluluğunu kontrol eden geçici günlükler | Eksik alanlar dolduruldu. Üyelik ve sipariş kaydı doğrulandı. Günlükler kaldırıldı. |
+| 20 | Sayfa değişince açık panelleri kapat | app.vue içinde rota değişimini izleyip ui.close() çağırma | Değişiklik ayrı commit ile kaydedildi. |
+| 21 | Misafir sepetindeki kuponu girişte koru | Sepet birleştirmede kupon kodunu aktarma | Kod farkı incelendi. Kupon aktarımı için ayrı otomatik test eklenmedi. |
+| 22 | Ürün görselleri tekrar ediyor | ImageGen ile görsel üretimi ve ürün koduyla eşleştirme | 120 görsel ve 6 Vue dosyası kopyalandı. Kullanıcı değişikliği tarayıcıda doğruladı. |
+| 23 | Temiz kurulumda site açılıyor mu | Bağımlılıkları ve .env dosyasını dışarıda bırakan kopyalama adımları | Ayrı klasörde kurulum yapıldı ve ana sayfa açıldı. |
+| 24 | npm audit uyarılarını incele | Zorlamasız npm audit fix önerisi | Bulgu sayısı 20’den 21’e çıktı. Tip kontrolü başarısız oldu. Bu işlem güvenlik sorunlarını çözmedi. |
+| 25 | TS2321 hatasını gider | Katalog isteğinde ofetch ve açık yanıt tipi | Öğrenci dosyayı değiştirdi. Testler, tip kontrolü, build, generate ve bağlantı taraması geçti. |

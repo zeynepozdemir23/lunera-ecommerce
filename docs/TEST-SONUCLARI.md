@@ -1,12 +1,25 @@
-# Son doğrulama — 19 Aralık 2026
+# Lunera test sonuçları • 20 Aralık 2026
 
-- npm install: başarılı (771 paket; Firebase/esbuild kurulum betiği uyarısı).
-- npm run typecheck: başarılı (TypeScript strict).
-- npm test: 9 test başarılı, 0 başarısız (katalog sayıları, filtreleme/sıralama/sayfalama, Türkçe arama, 404, API fonksiyonları ve Express HTTP/CORS testi, bileşen sayıları ve SFC sözdizimi, menü hedefleri).
-- npm run build: başarılı. Üretim derlemesi Vite büyük chunk uyarısı verdi; Lighthouse ölçülmedi.
-- npm run generate: başarılı, 218 HTML rotası üretildi. 120 ürün ayrıntı HTML dosyası var.
-- npm run audit:links: 218 HTML sayfası, 13.427 bağlantı kontrol edildi, 0 çözümlenemeyen dahili dosya hedefi. URL dosya hedefi testi, tüm düğmelerin tarayıcıda etkileşimli çalışmasının kanıtı değildir.
-- Üretilen HTML'de ana sayfa başlığı, 120 ürün katalog sayısı ve LUN-0001 ürünü doğrulandı.
-- Express sunucusu başarıyla başlatıldı ve gerçek HTTP istekleriyle CORS, filtre/sıralama ve 404 doğrulandı. Yönetilen tarayıcı önizleme servisi 503 verdi; etkileşimli tarayıcı QA tamamlanamadı.
-- Firebase yapılandırması mevcut fakat gerçek Firebase projesi verilmediğinden bulut bağlantısı doğrulanmadı.
-- Mobil/tablet/masaüstü CSS kırılımları mevcut; fiziksel tarayıcıdaki görsel ve etkileşimli testler öğrenci tarafından tamamlanmalı.
+## Son bağımlılık değişikliğinden sonra
+
+| Komut | Sonuç |
+|---|---|
+| npm test | 9 geçti, 0 başarısız. Katalog, Türkçe arama, filtreler, HTTP, CORS, hata yanıtları, bileşenler ve menü hedefleri kontrol edildi. |
+| npm run typecheck | Katalog isteğindeki TS2321 hatası giderildikten sonra geçti. |
+| npm run build | Üretim derlemesi tamamlandı. |
+| npm run generate | 218 rota üretildi. |
+| npm run audit:links | 218 HTML sayfasında 13.427 bağlantı tarandı. Çözümlenemeyen dahili hedef sayısı 0. |
+
+Bağlantı taraması dosya hedeflerini kontrol eder. Form, düğme ve dış bağlantı davranışlarını ayrıca denemek gerekir.
+
+## Windows ve Chrome üzerinde önceki kontroller
+
+- Ayrı klasörde .env ve node_modules olmadan npm install ve npm start ile ana sayfa açıldı. Bu deneme son paket değişikliğinden önce yapıldı.
+- Masaüstü, iPhone 16, iPhone SE ve iPad Mini boyutlarında örnek ekranlar incelendi. Mobil menü, sepet ve tablet ana sayfası görüntülendi. Kontrol edilen sayfalarda kullanıcı konsol hatası bildirmedi.
+- Firebase Authentication panelinde test üyeliği göründü. Demo sipariş numarası ile Firestore orders kaydındaki numara eşleşti. Başka kullanıcıya ait verinin reddi ayrıca sınanmalı.
+
+## Açık bulgular
+
+- npm audit fix sonrasında 14 orta, 7 yüksek seviyeli bulgu kaldı. Toplam önce 20 idi. Zorunlu sürüm yükseltmesi uygulanmadı.
+- Statik üretimde 500 kB üzeri JavaScript parçaları ve Nitro cache-driver.js çözümlemesi için uyarı alındı.
+- Güncel bağımlılıklarla sıfırdan kurulum, üretim sunucusu ve tüm referans ekranlarının birebir karşılaştırması henüz doğrulanmadı.
