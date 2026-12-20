@@ -29,7 +29,9 @@ export default defineNuxtPlugin(async()=>{
     }catch{useUiStore().notify('Çevrimdışı yerel veriler kullanılıyor.')}
    }
    if(ticket!==revision)return
-   if(uid!=='guest'&&guest.items.length){for(const item of guest.items){const existing=state.items.find(x=>x.product.id===item.product.id&&x.size===item.size);if(existing)existing.quantity=Math.min(existing.product.stock,existing.quantity+item.quantity);else state.items.push(item)}localStorage.removeItem('lunera-data:guest')}
+   if(uid!=='guest'&&guest.items.length){
+     if(guest.coupon.trim()) state.coupon=guest.coupon.trim().toUpperCase()
+     for(const item of guest.items){const existing=state.items.find(x=>x.product.id===item.product.id&&x.size===item.size);if(existing)existing.quantity=Math.min(existing.product.stock,existing.quantity+item.quantity);else state.items.push(item)}localStorage.removeItem('lunera-data:guest')}
    if(uid!=='guest'&&guest.favorites.length)for(const product of guest.favorites){if(!state.favorites.some(p=>p.id===product.id))state.favorites.push(product)}
    apply(state);localStorage.setItem('lunera-data:'+uid,JSON.stringify(state));loading=false
  }
