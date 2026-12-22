@@ -15,3 +15,7 @@ export interface FormErrors { [key:string]:string }
 export interface StoreLocation {name:string;city:string;district:string;address:string;hours:string}
 export interface InfoPage {slug:string;title:string;intro:string;sections:{title:string;text:string}[]}
 export interface ProfileData {name:string;email:string;phone?:string}
+
+export interface MenuLink { label:string; to:string; photo:number }
+export interface MenuGroup { heading:string; links:MenuLink[] }
+export interface MenuEntry extends MenuLink { groups:MenuGroup[] }

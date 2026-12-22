@@ -9,14 +9,18 @@ import reviews from './data/reviews.json'
 import type {Product,ProductFilters,ApiResponse} from '../types'
 export const products=productsJson as Product[]
 const normalize=(s:string)=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i')
+// Tektaş yüzüklerin ayrı vitrini de var. Yüzük filtrelerinde iki grubu birlikte tara.
+function matchesCategory(p:Product, category?:string) {
+  return !category || p.category===category || (category==='yuzuk' && p.category==='tektas')
+}
 export function queryProducts(f:ProductFilters={}):ApiResponse<Product[]> {
   let result=products.filter(p=>
-    (!f.category||p.category===f.category)&&(!f.design||p.designs.includes(f.design))&&(!f.material||p.material===f.material)&&(!f.brand||p.brand===f.brand)&&(!f.color||p.color===f.color)&&(!f.karat||p.karat===f.karat)&&(!f.collection||p.collection===f.collection)&&(!f.gift||p.gift===f.gift)&&(!f.min||p.price>=Number(f.min))&&(!f.max||p.price<=Number(f.max))&&(!f.sameDay||p.sameDay)&&(!f.sale||p.originalPrice>p.price)&&(!f.q||normalize(p.name+' '+p.category+' '+p.description+' '+p.designs.join(' ')).includes(normalize(f.q))))
+    matchesCategory(p,f.category)&&(!f.design||p.designs.includes(f.design))&&(!f.material||p.material===f.material)&&(!f.brand||p.brand===f.brand)&&(!f.color||p.color===f.color)&&(!f.karat||p.karat===f.karat)&&(!f.collection||p.collection===f.collection)&&(!f.gift||p.gift===f.gift)&&(!f.min||p.price>=Number(f.min))&&(!f.max||p.price<=Number(f.max))&&(!f.sameDay||p.sameDay)&&(!f.sale||p.originalPrice>p.price)&&(!f.q||normalize(f.q).trim().split(/\s+/).every(word=>normalize([p.id,p.name,p.category,p.brand,p.color,p.karat,p.collection,...p.designs].join(' ')).includes(word))))
   if(f.sort==='price-asc')result.sort((a,b)=>a.price-b.price)
   if(f.sort==='price-desc')result.sort((a,b)=>b.price-a.price)
   if(f.sort==='rating')result.sort((a,b)=>b.rating-a.rating)
   if(f.sort==='newest')result.reverse()
-  if(f.sort==='discount')result.sort((a,b)=>(b.originalPrice-b.price)-(a.originalPrice-a.price))
+  if(f.sort==='discount')result.sort((a,b)=>a.price/a.originalPrice-b.price/b.originalPrice)
   const limit=Math.max(1,Math.min(120,Number(f.limit)||12)),page=Math.max(1,Number(f.page)||1),total=result.length
   return {data:result.slice((page-1)*limit,page*limit),total,page,pages:Math.max(1,Math.ceil(total/limit))}
 }

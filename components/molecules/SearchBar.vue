@@ -1,2 +1,2 @@
 <script setup lang="ts">import {Search} from 'lucide-vue-next';const model=defineModel<string>({default:''});const emit=defineEmits<{search:[string]}>()</script>
-<template><form class="search-bar" @submit.prevent="emit('search',model)"><Search :size="19"/><input v-model="model" aria-label="Ürün ara" placeholder="Ne aramıştınız?" type="search"><button type="submit" class="sr-only">Ara</button></form></template>
+<template><form class="search-bar" @submit.prevent="emit('search',model)"><Search :size="19"/><input v-model="model" aria-label="Ürün ara" placeholder="Ara" type="search"><button type="submit" class="sr-only">Ara</button></form></template>

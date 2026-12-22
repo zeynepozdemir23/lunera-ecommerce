@@ -1,15 +1,87 @@
 <script setup lang="ts">
 import {catalogFetch} from "~/utils/catalogFetch";
 
-import {Search,UserRound,Heart,ShoppingBag,Menu,X,ChevronDown,Package,MapPin} from 'lucide-vue-next'
-import {subcategoryGroups,categoryNames,subcategoryLink} from '~/utils/subcategories'
-import {categoriesNav,giftLinks} from '~/utils/navigation'
-import type {ApiResponse,Product} from '~/types'
+import {UserRound,Heart,ShoppingBag,Menu,Truck,MapPin} from 'lucide-vue-next'
+import {menus,photoSrc} from '~/utils/shopMenu'
+
+
 const cart=useCartStore(),auth=useAuthStore(),ui=useUiStore(),favorites=useFavoritesStore()
 const search=ref(''),debounced=useDebounce(search),suggestions=ref<{id:string;name:string}[]>([]),focused=ref(false),hover=ref('')
-watch(debounced,async(q)=>{if(q.trim().length<2){suggestions.value=[];return}try{const result=await catalogFetch<{id:string;name:string}[]>('suggestions',{q});suggestions.value=result.data}catch{suggestions.value=[]}})
-function goSearch(q:string){focused.value=false;hover.value='';navigateTo({path:'/arama',query:{q}})}
-const nav=[{name:'Yeni Gelenler',to:'/kategori/yeni'},{name:'Altın',to:'/kategori/altin'},{name:'Pırlanta',to:'/kategori/pirlanta'},{name:'Yüzük',to:'/kategori/yuzuk'},{name:'Kolye',to:'/kategori/kolye'},{name:'Küpe',to:'/kategori/kupe'},{name:'Bileklik',to:'/kategori/bileklik'},{name:'Koleksiyonlar',to:'/koleksiyonlar'},{name:'Hediye',to:'/hediyeler'},{name:'Fırsatlar',to:'/kampanyalar'}]
-const route=useRoute();watch(()=>route.fullPath,()=>{hover.value='';focused.value=false;ui.close()})
+watch(search,()=>{suggestions.value=[]})
+watch(debounced,async(q,_,onCleanup)=>{
+ let current=true
+ onCleanup(()=>{current=false})
+ if(q.trim().length<2)return
+ try{
+  const result=await catalogFetch<{id:string;name:string}[]>('suggestions',{q:q.trim()})
+  if(current&&search.value===q)suggestions.value=result.data
+ }catch{if(current)suggestions.value=[]}
+})
+function goSearch(q:string){
+ focused.value=false
+ hover.value=''
+ navigateTo({path:'/arama',query:{q:q.trim()}})
+}
+function leaveSearch(e:FocusEvent){
+ if(!(e.currentTarget as HTMLElement).contains(e.relatedTarget as Node|null))focused.value=false
+}
+const catalog=useCatalogStore()
+await callOnce('shop-navigation',()=>catalog.load())
+const nav=computed(()=>menus.map(m=>m.to==='/koleksiyonlar'&&catalog.collections.length?{...m,groups:m.groups.map((g,i)=>i?g:{...g,links:catalog.collections.map((c,j)=>({label:c.name,to:'/koleksiyon/'+c.slug,photo:g.links[j]?.photo||1}))})}:m))
+const active=computed(()=>nav.value.find(m=>m.label===hover.value&&m.groups.length))
+const route=useRoute()
+watch(()=>route.fullPath,()=>{hover.value='';focused.value=false;ui.close()})
+function leave(e:FocusEvent){if(!(e.currentTarget as HTMLElement).contains(e.relatedTarget as Node|null))hover.value=''}
 </script>
-<template><header class="site-header"><div class="announcement"><span>Özel anlara, zamansız ışıltılar.</span><NuxtLink to="/sertifika">Dijital sertifika</NuxtLink></div><div class="head-main container"><div class="header-left"><IconButton class="mobile-only" label="Menü" @click="ui.drawer='menu'"><Menu/></IconButton><NuxtLink class="desktop-only subtle-link" to="/magazalar"><MapPin :size="17"/> Mağazalar</NuxtLink><NuxtLink class="desktop-only subtle-link" to="/siparis-takibi"><Package :size="17"/> Sipariş takibi</NuxtLink></div><NuxtLink to="/" class="brand"><span class="brand-symbol">✧</span>LUNERA<small>F I N E &nbsp; J E W E L L E R Y</small></NuxtLink><div class="header-actions"><button class="icon-btn" aria-label="Hesabım" @click="auth.loggedIn?navigateTo('/hesabim'):ui.modal='login'"><UserRound :size="23"/></button><NuxtLink class="icon-btn" to="/favoriler" aria-label="Favoriler"><Heart :size="23"/><ClientOnly><span v-if="favorites.items.length" class="counter">{{favorites.items.length}}</span></ClientOnly></NuxtLink><button class="icon-btn" aria-label="Sepetim" @click="ui.drawer='cart'"><ShoppingBag :size="23"/><ClientOnly><span class="counter">{{cart.count}}</span></ClientOnly></button></div></div><div class="nav-wrap" @mouseleave="hover=''"><div class="container nav-row"><nav class="main-nav" aria-label="Ana menü"><NuxtLink v-for="n in nav" :key="n.to" :to="n.to" @mouseenter="hover=n.name" @focus="hover=n.name">{{n.name}}<ChevronDown v-if="['Altın','Pırlanta','Hediye','Koleksiyonlar'].includes(n.name)" :size="12"/></NuxtLink></nav><div class="search-wrap" @focusin="focused=true" @focusout="focused=false"><SearchBar v-model="search" @search="goSearch"/><div v-if="focused&&suggestions.length" class="suggestions" @mousedown.prevent><NuxtLink v-for="s in suggestions" :key="s.id" :to="'/urun/'+s.id">{{s.name}}</NuxtLink><button class="text-link" @click="goSearch(search)">Tüm sonuçları gör</button></div></div></div><div v-if="['Altın','Pırlanta','Hediye','Koleksiyonlar'].includes(hover)" class="mega-menu"><div class="container mega-inner"><div><h3>{{hover}}</h3><NuxtLink v-for="cat in categoriesNav" v-show="hover==='Altın'||hover==='Pırlanta'" :key="cat.slug" :to="'/kategori/'+cat.slug+'?material='+encodeURIComponent(hover)">{{cat.name}}</NuxtLink><NuxtLink v-for="g in giftLinks" v-show="hover==='Hediye'" :key="g[0]" :to="'/hediye/'+g[0]">{{g[1]}}</NuxtLink><template v-if="hover==='Koleksiyonlar'"><NuxtLink v-for="c in ['aurora','verdant','celeste','heritage','minimal','royal','monte','geometri']" :key="c" :to="'/koleksiyon/'+c">{{c[0]?.toUpperCase()+c.slice(1)}}</NuxtLink></template></div><CategoryTile name="Zamansız yüzükler" :image="0" to="/kategori/yuzuk"/><CategoryTile name="Özel kolyeler" :image="1" to="/kategori/kolye"/><CategoryTile name="Tüm tasarımlar" :image="3" to="/kategori/tumu"/><div v-if="['Altın','Pırlanta'].includes(hover)" class="mega-subgroups"><div v-for="(designs,category) in subcategoryGroups" :key="category"><strong>{{categoryNames[category]}}</strong><NuxtLink v-for="design in designs" :key="design" :to="subcategoryLink(category,design,hover)">{{design}} {{categoryNames[category]}}</NuxtLink></div><div><strong>Diğer Seçenekler</strong><NuxtLink to="/kategori/ayni-gun-kargo">Aynı gün kargo</NuxtLink><NuxtLink to="/kategori/cok-satan">Çok satanlar</NuxtLink><NuxtLink to="/kategori/hediye-onerileri">15.000 TL altı</NuxtLink><NuxtLink to="/kategori/tumu?karat=22%20Ayar">22 Ayar</NuxtLink><NuxtLink to="/markalar">Markalar</NuxtLink><NuxtLink to="/katalog">Katalog</NuxtLink></div></div></div></div></div><div class="mobile-search"><SearchBar v-model="search" @search="goSearch"/></div></header></template>
+<template>
+<header class="site-header" @keydown.esc="hover='';focused=false">
+ <div class="announcement"><NuxtLink to="/sertifika">LUNERA GÜVENCEMDE · DİJİTAL SERTİFİKA</NuxtLink></div>
+ <div class="head-main container">
+  <div class="header-left">
+   <IconButton class="mobile-only" label="Menü" @click="ui.drawer='menu'"><Menu/></IconButton>
+   <NuxtLink class="desktop-only subtle-link" to="/magazalar"><MapPin :size="18"/> Mağazalar</NuxtLink>
+   <button class="icon-btn desktop-only" aria-label="Hesabım" @click="auth.loggedIn?navigateTo('/hesabim'):ui.modal='login'"><UserRound/></button>
+   <NuxtLink class="desktop-only icon-btn" aria-label="Sipariş takibi" to="/siparis-takibi"><Truck/></NuxtLink>
+   <NuxtLink class="desktop-only icon-btn" to="/favoriler" aria-label="Favoriler"><Heart/><ClientOnly><span v-if="favorites.items.length" class="counter">{{favorites.items.length}}</span></ClientOnly></NuxtLink>
+  </div>
+  <NuxtLink to="/" class="brand">LUNERA<small>FINE JEWELLERY</small></NuxtLink>
+  <div class="header-actions">
+   <div class="search-wrap desktop-only" @focusin="focused=true" @focusout="leaveSearch">
+    <SearchBar v-model="search" @search="goSearch"/>
+    <div v-if="focused&&suggestions.length" class="suggestions" @mousedown.prevent @click="focused=false">
+     <NuxtLink v-for="s in suggestions" :key="s.id" :to="'/urun/'+s.id">{{s.name}}</NuxtLink>
+     <button class="text-link" @click="goSearch(search)">Tüm sonuçları gör</button>
+    </div>
+   </div>
+   <button class="icon-btn mobile-only" aria-label="Hesabım" @click="auth.loggedIn?navigateTo('/hesabim'):ui.modal='login'"><UserRound/></button>
+   <NuxtLink class="mobile-only icon-btn" to="/favoriler" aria-label="Favoriler"><Heart/><ClientOnly><span v-if="favorites.items.length" class="counter">{{favorites.items.length}}</span></ClientOnly></NuxtLink>
+   <button class="icon-btn" aria-label="Sepetim" @click="ui.drawer='cart'"><ShoppingBag/><ClientOnly><span class="counter">{{cart.count}}</span></ClientOnly></button>
+  </div>
+ </div>
+ <div class="nav-wrap" @mouseleave="hover=''" @focusout="leave">
+  <nav class="main-nav" aria-label="Ana menü">
+   <NuxtLink v-for="m in nav" :key="m.to" :class="{open:active===m}" :to="m.to" @mouseenter="hover=m.label" @focus="hover=m.label" @click="hover=''">{{m.label}}</NuxtLink>
+  </nav>
+  <div v-if="active" class="shop-panel">
+   <div class="shop-inner">
+    <div class="shop-rail">
+     <NuxtLink :to="active.to"><img :src="photoSrc(active.photo)" alt="">{{active.label}} · Tümü</NuxtLink>
+     <NuxtLink v-for="g in active.groups.slice(0,5)" :key="g.heading" :to="g.links[0]!.to"><img :src="photoSrc(g.links[0]!.photo)" alt="">{{g.links[0]!.label}}</NuxtLink>
+    </div>
+    <div class="shop-columns"><div v-for="g in active.groups" :key="g.heading">
+     <strong>{{g.heading}}</strong>
+     <NuxtLink v-for="l in g.links" :key="l.to" :to="l.to">{{l.label}}</NuxtLink>
+    </div></div>
+    <NuxtLink v-if="active.groups.length<6 || active.to==='/kategori/erkek'" class="shop-poster" :to="active.to"><img :src="photoSrc(active.photo)" :alt="active.label">{{active.label}} →</NuxtLink>
+   </div>
+  </div>
+ </div>
+ <div class="mobile-search" @focusin="focused=true" @focusout="leaveSearch">
+    <SearchBar v-model="search" @search="goSearch"/>
+    <div v-if="focused&&suggestions.length" class="suggestions" @mousedown.prevent @click="focused=false">
+     <NuxtLink v-for="s in suggestions" :key="s.id" :to="'/urun/'+s.id">{{s.name}}</NuxtLink>
+     <button class="text-link" @click="goSearch(search)">Tüm sonuçları gör</button>
+    </div>
+   </div>
+</header>
+</template>
