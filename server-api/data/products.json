@@ -1,7 +1,7 @@
 [
   {
     "id": "LUN-0001",
-    "name": "Işıltı Pırlanta Yüzük",
+    "name": "Pırlanta Tektaş Yüzük",
     "category": "yuzuk",
     "material": "Pırlanta",
     "brand": "lunera",
@@ -20,20 +20,20 @@
     ],
     "collection": "aurora",
     "gift": "yeni-yil",
-    "description": "Işıltı koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Tektaş Yüzük · Sarı Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 3,
     "sameDay": true,
     "designs": [
       "Tektaş",
-      "Tasarım"
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0002",
-    "name": "Sonsuz Altın Yüzük",
+    "name": "Pırlanta Baget Tektaş Yüzük",
     "category": "yuzuk",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "aurea",
     "price": 6025,
     "originalPrice": 6025,
@@ -49,27 +49,27 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "dogum-gunu",
-    "description": "Sonsuz koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Baget Tektaş Yüzük · Beyaz Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 4,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
-      "Tektaş",
-      "Baget"
+      "Baget",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0003",
-    "name": "Zarafet Altın Yüzük",
+    "name": "Pırlanta Beştaş Yüzük",
     "category": "yuzuk",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "velin",
     "price": 7300,
     "originalPrice": 7300,
     "image": 0,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -79,27 +79,26 @@
       "20"
     ],
     "collection": "celeste",
-    "gift": "yenidogan",
-    "description": "Zarafet koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Pırlanta Beştaş Yüzük · Rose Altın tonlarında, beştaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Beştaş",
-      "Tamtur"
+      "Beştaş"
     ]
   },
   {
     "id": "LUN-0004",
-    "name": "Luna Pırlanta Yüzük",
+    "name": "Altın Taşlı Yüzük",
     "category": "yuzuk",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "solis",
     "price": 23075,
     "originalPrice": 28844,
     "image": 0,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -110,18 +109,18 @@
     ],
     "collection": "heritage",
     "gift": "evlilik-yildonumu",
-    "description": "Luna koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Taşlı Yüzük · Sarı Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 6,
     "sameDay": false,
     "designs": [
-      "Beştaş",
-      "Serçe Parmak"
+      "Tasarım",
+      "Taşlı"
     ]
   },
   {
     "id": "LUN-0005",
-    "name": "İnci Dokunuş Altın Yüzük",
+    "name": "Altın Sade Yüzük",
     "category": "yuzuk",
     "material": "Altın",
     "brand": "nacre",
@@ -129,7 +128,7 @@
     "originalPrice": 9850,
     "image": 0,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
       "10",
       "12",
@@ -140,7 +139,7 @@
     ],
     "collection": "minimal",
     "gift": "dugun",
-    "description": "İnci Dokunuş koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Sade Yüzük · Beyaz Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 7,
     "sameDay": true,
@@ -150,7 +149,7 @@
   },
   {
     "id": "LUN-0006",
-    "name": "Yıldız Altın Yüzük",
+    "name": "Altın Yıldız Yüzük",
     "category": "yuzuk",
     "material": "Altın",
     "brand": "avira",
@@ -158,7 +157,7 @@
     "originalPrice": 11125,
     "image": 0,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -167,21 +166,22 @@
       "18",
       "20"
     ],
-    "collection": "royal",
-    "gift": "anneler-gunu",
-    "description": "Yıldız koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "collection": "geometri",
+    "gift": "yeni-yil",
+    "description": "Altın Yıldız Yüzük · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 8,
     "sameDay": false,
     "designs": [
-      "Taşlı"
+      "Tasarım",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0007",
-    "name": "Duru Pırlanta Yüzük",
+    "name": "Altın Baget Yüzük",
     "category": "yuzuk",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "orva",
     "price": 26900,
     "originalPrice": 33625,
@@ -196,22 +196,21 @@
       "18",
       "20"
     ],
-    "collection": "monte",
+    "collection": "geometri",
     "gift": "sevgililer-gunu",
-    "description": "Duru koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Baget Yüzük · Sarı Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 9,
     "sameDay": true,
     "designs": [
-      "Sade",
       "Baget"
     ]
   },
   {
     "id": "LUN-0008",
-    "name": "Ahenk Altın Yüzük",
+    "name": "Pırlanta İkili Yüzük",
     "category": "yuzuk",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "mira",
     "price": 13675,
     "originalPrice": 13675,
@@ -228,7 +227,7 @@
     ],
     "collection": "geometri",
     "gift": "babalar-gunu",
-    "description": "Ahenk koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta İkili Yüzük · Beyaz Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 10,
     "sameDay": false,
@@ -238,7 +237,7 @@
   },
   {
     "id": "LUN-0009",
-    "name": "Nova Altın Yüzük",
+    "name": "Altın Mühür Yüzük",
     "category": "yuzuk",
     "material": "Altın",
     "brand": "lunera",
@@ -255,19 +254,20 @@
       "18",
       "20"
     ],
-    "collection": "aurora",
+    "collection": "monte",
     "gift": "yeni-yil",
-    "description": "Nova koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Mühür Yüzük · Rose Altın tonlarında, serçe parmak tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 11,
     "sameDay": true,
     "designs": [
-      "Serçe Parmak"
+      "Serçe parmak",
+      "Kişiselleştirilmiş"
     ]
   },
   {
     "id": "LUN-0010",
-    "name": "Sedef Pırlanta Yüzük",
+    "name": "Pırlanta Tamtur Yüzük",
     "category": "yuzuk",
     "material": "Pırlanta",
     "brand": "aurea",
@@ -275,7 +275,7 @@
     "originalPrice": 38406,
     "image": 0,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -285,46 +285,50 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "dogum-gunu",
-    "description": "Sedef koleksiyonunun özgün yüzük tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Tamtur Yüzük · Sarı Altın tonlarında, tamtur tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 12,
     "sameDay": false,
     "designs": [
-      "Taşlı",
-      "Tamtur"
+      "Tamtur",
+      "Elmas",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0011",
-    "name": "Işıltı Pırlanta Kolye",
+    "name": "Altın Güneş Kolye",
     "category": "kolye",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "aurea",
     "price": 20200,
     "originalPrice": 25250,
     "image": 10,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "aurora",
-    "gift": "dogum-gunu",
-    "description": "Işıltı koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Güneş Kolye · Sarı Altın tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 3,
     "sameDay": true,
     "designs": [
       "Zincir",
-      "Kişiselleştirilmiş"
+      "Kolye ucu",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0012",
-    "name": "Sonsuz Altın Kolye",
+    "name": "Pırlanta Damla Kolye",
     "category": "kolye",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "velin",
     "price": 6975,
     "originalPrice": 6975,
@@ -332,22 +336,25 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "verdant",
-    "gift": "yenidogan",
-    "description": "Sonsuz koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Damla Kolye · Beyaz Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 4,
     "sameDay": false,
     "designs": [
-      "Zincir",
-      "Kolye Ucu"
+      "Tektaş",
+      "Elmas",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0013",
-    "name": "Zarafet Altın Kolye",
+    "name": "Altın Küre Kolye",
     "category": "kolye",
     "material": "Altın",
     "brand": "solis",
@@ -357,70 +364,79 @@
     "color": "Rose Altın",
     "karat": "22 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "celeste",
     "gift": "evlilik-yildonumu",
-    "description": "Zarafet koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Küre Kolye · Rose Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Sade"
+      "Sade",
+      "Zincir",
+      "Kolye ucu"
     ]
   },
   {
     "id": "LUN-0014",
-    "name": "Luna Pırlanta Kolye",
+    "name": "Altın Üçgen Kolye",
     "category": "kolye",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "nacre",
     "price": 24025,
     "originalPrice": 30031,
     "image": 1,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
-    "collection": "heritage",
+    "collection": "geometri",
     "gift": "dugun",
-    "description": "Luna koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Üçgen Kolye · Sarı Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 6,
     "sameDay": false,
     "designs": [
-      "Sade",
-      "Gerdanlık"
+      "Tasarım",
+      "Zincir"
     ]
   },
   {
     "id": "LUN-0015",
-    "name": "İnci Dokunuş Altın Kolye",
+    "name": "Pırlanta Çelenk Kolye",
     "category": "kolye",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "avira",
     "price": 10800,
     "originalPrice": 10800,
     "image": 1,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "minimal",
     "gift": "anneler-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Çelenk Kolye · Beyaz Altın tonlarında, gerdanlık tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 7,
     "sameDay": true,
     "designs": [
-      "Taşlı"
+      "Gerdanlık",
+      "Suyolu"
     ]
   },
   {
     "id": "LUN-0016",
-    "name": "Yıldız Altın Kolye",
+    "name": "Altın Sonsuzluk Kolye",
     "category": "kolye",
     "material": "Altın",
     "brand": "orva",
@@ -428,13 +444,15 @@
     "originalPrice": 12075,
     "image": 1,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "royal",
     "gift": "sevgililer-gunu",
-    "description": "Yıldız koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Sonsuzluk Kolye · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 8,
     "sameDay": false,
@@ -444,7 +462,7 @@
   },
   {
     "id": "LUN-0017",
-    "name": "Duru Pırlanta Kolye",
+    "name": "Pırlanta Kutup Yıldızı Kolye",
     "category": "kolye",
     "material": "Pırlanta",
     "brand": "mira",
@@ -454,22 +472,26 @@
     "color": "Sarı Altın",
     "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "monte",
-    "gift": "babalar-gunu",
-    "description": "Duru koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Kutup Yıldızı Kolye · Sarı Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 9,
     "sameDay": true,
     "designs": [
       "Taşlı",
-      "Kolye Ucu"
+      "Kolye ucu",
+      "Gerdanlık",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0018",
-    "name": "Ahenk Altın Kolye",
+    "name": "Altın Plaka Kolye",
     "category": "kolye",
     "material": "Altın",
     "brand": "lunera",
@@ -479,21 +501,24 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "geometri",
     "gift": "yeni-yil",
-    "description": "Ahenk koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Plaka Kolye · Beyaz Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 10,
     "sameDay": false,
     "designs": [
+      "Sade",
       "Kişiselleştirilmiş"
     ]
   },
   {
     "id": "LUN-0019",
-    "name": "Nova Altın Kolye",
+    "name": "Altın Kalp Kolye",
     "category": "kolye",
     "material": "Altın",
     "brand": "aurea",
@@ -501,47 +526,52 @@
     "originalPrice": 15900,
     "image": 1,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "aurora",
-    "gift": "dogum-gunu",
-    "description": "Nova koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Kalp Kolye · Rose Altın tonlarında, kolye ucu tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 11,
     "sameDay": true,
     "designs": [
-      "Gerdanlık"
+      "Kolye ucu",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0020",
-    "name": "Sedef Pırlanta Kolye",
+    "name": "Altın Düğüm Kolye",
     "category": "kolye",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "velin",
     "price": 31675,
     "originalPrice": 39594,
     "image": 1,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
-    "collection": "verdant",
-    "gift": "yenidogan",
-    "description": "Sedef koleksiyonunun özgün kolye tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "collection": "monte",
+    "gift": "dogum-gunu",
+    "description": "Altın Düğüm Kolye · Sarı Altın tonlarında, kolye ucu tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 12,
     "sameDay": false,
     "designs": [
-      "Tasarım"
+      "Kolye ucu"
     ]
   },
   {
     "id": "LUN-0021",
-    "name": "Işıltı Pırlanta Küpe",
+    "name": "Pırlanta Taşlı Halka Küpe",
     "category": "kupe",
     "material": "Pırlanta",
     "brand": "velin",
@@ -553,21 +583,21 @@
     "sizes": [
       "Standart"
     ],
-    "collection": "aurora",
-    "gift": "yenidogan",
-    "description": "Işıltı koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "collection": "monte",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Taşlı Halka Küpe · Sarı Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 3,
     "sameDay": true,
     "designs": [
+      "Taşlı",
       "Halka",
-      "Tektaş",
-      "Helix"
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0022",
-    "name": "Sonsuz Altın Küpe",
+    "name": "Altın Halka Küpe",
     "category": "kupe",
     "material": "Altın",
     "brand": "solis",
@@ -575,24 +605,24 @@
     "originalPrice": 7925,
     "image": 2,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
       "Standart"
     ],
-    "collection": "verdant",
+    "collection": "monte",
     "gift": "evlilik-yildonumu",
-    "description": "Sonsuz koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Halka Küpe · Beyaz Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 4,
     "sameDay": false,
     "designs": [
-      "Halka",
-      "Kıkırdak"
+      "Sade",
+      "Halka"
     ]
   },
   {
     "id": "LUN-0023",
-    "name": "Zarafet Altın Küpe",
+    "name": "Altın Top Küpe",
     "category": "kupe",
     "material": "Altın",
     "brand": "nacre",
@@ -606,18 +636,17 @@
     ],
     "collection": "celeste",
     "gift": "dugun",
-    "description": "Zarafet koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Top Küpe · Rose Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Sade",
-      "Tragus"
+      "Sade"
     ]
   },
   {
     "id": "LUN-0024",
-    "name": "Luna Pırlanta Küpe",
+    "name": "Pırlanta Damla Küpe",
     "category": "kupe",
     "material": "Pırlanta",
     "brand": "avira",
@@ -625,49 +654,51 @@
     "originalPrice": 31219,
     "image": 2,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "heritage",
-    "gift": "anneler-gunu",
-    "description": "Luna koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Damla Küpe · Sarı Altın tonlarında, sallantılı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 6,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
-      "Sade",
-      "Sallantılı"
+      "Sallantılı",
+      "Elmas",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0025",
-    "name": "İnci Dokunuş Altın Küpe",
+    "name": "Pırlanta Safir Küpe",
     "category": "kupe",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "orva",
     "price": 11750,
     "originalPrice": 11750,
     "image": 9,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "Standart"
     ],
-    "collection": "minimal",
+    "collection": "monte",
     "gift": "sevgililer-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Safir Küpe · Beyaz Altın tonlarında, renkli taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 7,
     "sameDay": true,
     "designs": [
-      "Taşlı",
-      "Helix"
+      "Renkli taşlı",
+      "Halka",
+      "Aqua"
     ]
   },
   {
     "id": "LUN-0026",
-    "name": "Yıldız Altın Küpe",
+    "name": "Altın Yelpaze Küpe",
     "category": "kupe",
     "material": "Altın",
     "brand": "mira",
@@ -675,25 +706,26 @@
     "originalPrice": 13025,
     "image": 2,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
-    "collection": "royal",
-    "gift": "babalar-gunu",
-    "description": "Yıldız koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "collection": "geometri",
+    "gift": "yeni-yil",
+    "description": "Altın Yelpaze Küpe · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 8,
     "sameDay": false,
     "designs": [
-      "Tasarım"
+      "Tasarım",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0027",
-    "name": "Duru Pırlanta Küpe",
+    "name": "Altın Hilal Küpe",
     "category": "kupe",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "lunera",
     "price": 28800,
     "originalPrice": 36000,
@@ -705,20 +737,20 @@
     ],
     "collection": "monte",
     "gift": "yeni-yil",
-    "description": "Duru koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Hilal Küpe · Sarı Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 9,
     "sameDay": true,
     "designs": [
       "Taşlı",
-      "Kıkırdak"
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0028",
-    "name": "Ahenk Altın Küpe",
+    "name": "Pırlanta Tektaş Küpe",
     "category": "kupe",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "aurea",
     "price": 15575,
     "originalPrice": 15575,
@@ -730,7 +762,7 @@
     ],
     "collection": "geometri",
     "gift": "dogum-gunu",
-    "description": "Ahenk koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Tektaş Küpe · Beyaz Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 10,
     "sameDay": false,
@@ -740,7 +772,7 @@
   },
   {
     "id": "LUN-0029",
-    "name": "Nova Altın Küpe",
+    "name": "Altın Damla Küpe",
     "category": "kupe",
     "material": "Altın",
     "brand": "velin",
@@ -748,13 +780,13 @@
     "originalPrice": 16850,
     "image": 9,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "aurora",
-    "gift": "yenidogan",
-    "description": "Nova koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Altın Damla Küpe · Rose Altın tonlarında, sallantılı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 11,
     "sameDay": true,
@@ -764,59 +796,59 @@
   },
   {
     "id": "LUN-0030",
-    "name": "Sedef Pırlanta Küpe",
+    "name": "Altın Düğüm Küpe",
     "category": "kupe",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "solis",
     "price": 32625,
     "originalPrice": 40781,
     "image": 2,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
-    "collection": "verdant",
+    "collection": "monte",
     "gift": "evlilik-yildonumu",
-    "description": "Sedef koleksiyonunun özgün küpe tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Düğüm Küpe · Sarı Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 12,
     "sameDay": false,
     "designs": [
-      "Tasarım",
-      "Tragus"
+      "Tasarım"
     ]
   },
   {
     "id": "LUN-0031",
-    "name": "Işıltı Pırlanta Bileklik",
+    "name": "Altın Künye Bileklik",
     "category": "bileklik",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "solis",
     "price": 22100,
     "originalPrice": 27625,
     "image": 3,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "aurora",
     "gift": "evlilik-yildonumu",
-    "description": "Işıltı koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Künye Bileklik · Sarı Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 3,
     "sameDay": true,
     "designs": [
-      "Zincir",
-      "Kişiselleştirilmiş"
+      "Sade",
+      "Kişiselleştirilmiş",
+      "Zincir"
     ]
   },
   {
     "id": "LUN-0032",
-    "name": "Sonsuz Altın Bileklik",
+    "name": "Altın Kalp Bileklik",
     "category": "bileklik",
     "material": "Altın",
     "brand": "nacre",
@@ -826,13 +858,13 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "verdant",
     "gift": "dugun",
-    "description": "Sonsuz koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Kalp Bileklik · Beyaz Altın tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 4,
     "sameDay": false,
@@ -843,7 +875,7 @@
   },
   {
     "id": "LUN-0033",
-    "name": "Zarafet Altın Bileklik",
+    "name": "Altın Şahmeran Bileklik",
     "category": "bileklik",
     "material": "Altın",
     "brand": "avira",
@@ -851,26 +883,25 @@
     "originalPrice": 10150,
     "image": 3,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "celeste",
     "gift": "anneler-gunu",
-    "description": "Zarafet koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Şahmeran Bileklik · Rose Altın tonlarında, şahmeran tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Sade",
       "Şahmeran"
     ]
   },
   {
     "id": "LUN-0034",
-    "name": "Luna Pırlanta Bileklik",
+    "name": "Pırlanta Suyolu Bileklik",
     "category": "bileklik",
     "material": "Pırlanta",
     "brand": "orva",
@@ -878,52 +909,52 @@
     "originalPrice": 32406,
     "image": 3,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "heritage",
     "gift": "sevgililer-gunu",
-    "description": "Luna koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Suyolu Bileklik · Sarı Altın tonlarında, suyolu tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 6,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
-      "Sade",
       "Suyolu"
     ]
   },
   {
     "id": "LUN-0035",
-    "name": "İnci Dokunuş Altın Bileklik",
+    "name": "Pırlanta Beş Taş Bileklik",
     "category": "bileklik",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "mira",
     "price": 12700,
     "originalPrice": 12700,
     "image": 3,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "minimal",
     "gift": "babalar-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Beş Taş Bileklik · Beyaz Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 7,
     "sameDay": true,
     "designs": [
-      "Taşlı"
+      "Taşlı",
+      "Elmas"
     ]
   },
   {
     "id": "LUN-0036",
-    "name": "Yıldız Altın Bileklik",
+    "name": "Altın Halka Bileklik",
     "category": "bileklik",
     "material": "Altın",
     "brand": "lunera",
@@ -933,25 +964,26 @@
     "color": "Rose Altın",
     "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
-    "collection": "royal",
+    "collection": "monte",
     "gift": "yeni-yil",
-    "description": "Yıldız koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Halka Bileklik · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 8,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
-      "Tasarım"
+      "Tasarım",
+      "Zincir"
     ]
   },
   {
     "id": "LUN-0037",
-    "name": "Duru Pırlanta Bileklik",
+    "name": "Altın Yıldız Bileklik",
     "category": "bileklik",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "aurea",
     "price": 29750,
     "originalPrice": 37188,
@@ -959,24 +991,25 @@
     "color": "Sarı Altın",
     "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "monte",
-    "gift": "dogum-gunu",
-    "description": "Duru koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Yıldız Bileklik · Sarı Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 9,
     "sameDay": true,
     "designs": [
       "Taşlı",
-      "Charm"
+      "Charm",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0038",
-    "name": "Ahenk Altın Bileklik",
+    "name": "Altın Madalyon Bileklik",
     "category": "bileklik",
     "material": "Altın",
     "brand": "velin",
@@ -986,39 +1019,40 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "geometri",
-    "gift": "yenidogan",
-    "description": "Ahenk koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Altın Madalyon Bileklik · Beyaz Altın tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 10,
     "sameDay": false,
     "designs": [
-      "Kişiselleştirilmiş"
+      "Zincir",
+      "Charm"
     ]
   },
   {
     "id": "LUN-0039",
-    "name": "Nova Altın Bileklik",
+    "name": "Pırlanta Suyolu Bileklik",
     "category": "bileklik",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "solis",
     "price": 17800,
     "originalPrice": 17800,
     "image": 3,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "aurora",
     "gift": "evlilik-yildonumu",
-    "description": "Nova koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Suyolu Bileklik · Rose Altın tonlarında, suyolu tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 11,
     "sameDay": true,
@@ -1028,61 +1062,58 @@
   },
   {
     "id": "LUN-0040",
-    "name": "Sedef Pırlanta Bileklik",
+    "name": "Altın Şahmeran Bileklik",
     "category": "bileklik",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "nacre",
     "price": 33575,
     "originalPrice": 41969,
     "image": 3,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "verdant",
     "gift": "dugun",
-    "description": "Sedef koleksiyonunun özgün bileklik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Şahmeran Bileklik · Sarı Altın tonlarında, şahmeran tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 12,
     "sameDay": false,
     "designs": [
-      "Tasarım",
       "Şahmeran"
     ]
   },
   {
     "id": "LUN-0041",
-    "name": "Işıltı Pırlanta Bilezik",
+    "name": "Altın Ajda Bilezik",
     "category": "bilezik",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "nacre",
     "price": 23050,
     "originalPrice": 28812,
     "image": 4,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "aurora",
-    "gift": "dugun",
-    "description": "Işıltı koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Ajda Bilezik · Sarı Altın tonlarında, ajda tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 3,
     "sameDay": true,
     "designs": [
       "Ajda",
-      "Koleksiyon"
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0042",
-    "name": "Sonsuz Altın Bilezik",
+    "name": "Altın Burgu Bilezik",
     "category": "bilezik",
     "material": "Altın",
     "brand": "avira",
@@ -1090,25 +1121,23 @@
     "originalPrice": 9825,
     "image": 4,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "verdant",
     "gift": "anneler-gunu",
-    "description": "Sonsuz koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Burgu Bilezik · Beyaz Altın tonlarında, burgu tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 4,
     "sameDay": false,
     "designs": [
-      "Ajda"
+      "Burgu"
     ]
   },
   {
     "id": "LUN-0043",
-    "name": "Zarafet Altın Bilezik",
+    "name": "Altın Bombeli Bilezik",
     "category": "bilezik",
     "material": "Altın",
     "brand": "orva",
@@ -1116,41 +1145,37 @@
     "originalPrice": 11100,
     "image": 4,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "celeste",
     "gift": "sevgililer-gunu",
-    "description": "Zarafet koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Bombeli Bilezik · Rose Altın tonlarında, bombeli tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Sade"
+      "Bombeli"
     ]
   },
   {
     "id": "LUN-0044",
-    "name": "Luna Pırlanta Bilezik",
+    "name": "Altın Sade Bilezik",
     "category": "bilezik",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "mira",
     "price": 26875,
     "originalPrice": 33594,
     "image": 4,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "heritage",
     "gift": "babalar-gunu",
-    "description": "Luna koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Sade Bilezik · Sarı Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 6,
     "sameDay": false,
@@ -1160,23 +1185,21 @@
   },
   {
     "id": "LUN-0045",
-    "name": "İnci Dokunuş Altın Bilezik",
+    "name": "Pırlanta Taşlı Bilezik",
     "category": "bilezik",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "lunera",
     "price": 13650,
     "originalPrice": 13650,
     "image": 4,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "minimal",
     "gift": "yeni-yil",
-    "description": "İnci Dokunuş koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Taşlı Bilezik · Beyaz Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 7,
     "sameDay": true,
@@ -1186,7 +1209,7 @@
   },
   {
     "id": "LUN-0046",
-    "name": "Yıldız Altın Bilezik",
+    "name": "Altın Örgü Bilezik",
     "category": "bilezik",
     "material": "Altın",
     "brand": "aurea",
@@ -1194,25 +1217,23 @@
     "originalPrice": 14925,
     "image": 4,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "royal",
     "gift": "dogum-gunu",
-    "description": "Yıldız koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Örgü Bilezik · Rose Altın tonlarında, koleksiyon tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 8,
     "sameDay": false,
     "designs": [
-      "Tasarım"
+      "Koleksiyon"
     ]
   },
   {
     "id": "LUN-0047",
-    "name": "Duru Pırlanta Bilezik",
+    "name": "Pırlanta Açık Uçlu Bilezik",
     "category": "bilezik",
     "material": "Pırlanta",
     "brand": "velin",
@@ -1222,23 +1243,23 @@
     "color": "Sarı Altın",
     "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "monte",
-    "gift": "yenidogan",
-    "description": "Duru koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Açık Uçlu Bilezik · Sarı Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 9,
     "sameDay": true,
     "designs": [
-      "Taşlı"
+      "Taşlı",
+      "Cuff",
+      "Yılbaşı"
     ]
   },
   {
     "id": "LUN-0048",
-    "name": "Ahenk Altın Bilezik",
+    "name": "Altın Düz Bilezik",
     "category": "bilezik",
     "material": "Altın",
     "brand": "solis",
@@ -1248,23 +1269,21 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "geometri",
     "gift": "evlilik-yildonumu",
-    "description": "Ahenk koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Düz Bilezik · Beyaz Altın tonlarında, sade tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 10,
     "sameDay": false,
     "designs": [
-      "Koleksiyon"
+      "Sade"
     ]
   },
   {
     "id": "LUN-0049",
-    "name": "Nova Altın Bilezik",
+    "name": "Altın Burgu Bilezik",
     "category": "bilezik",
     "material": "Altın",
     "brand": "nacre",
@@ -1272,49 +1291,48 @@
     "originalPrice": 18750,
     "image": 4,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "aurora",
     "gift": "dugun",
-    "description": "Nova koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Burgu Bilezik · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 11,
     "sameDay": true,
-    "designs": []
-  },
-  {
-    "id": "LUN-0050",
-    "name": "Sedef Pırlanta Bilezik",
-    "category": "bilezik",
-    "material": "Pırlanta",
-    "brand": "avira",
-    "price": 34525,
-    "originalPrice": 43156,
-    "image": 4,
-    "color": "Sarı Altın",
-    "karat": "14 Ayar",
-    "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
-    ],
-    "collection": "verdant",
-    "gift": "anneler-gunu",
-    "description": "Sedef koleksiyonunun özgün bilezik tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.6,
-    "stock": 12,
-    "sameDay": false,
     "designs": [
       "Tasarım"
     ]
   },
   {
+    "id": "LUN-0050",
+    "name": "Altın Çapraz Bilezik",
+    "category": "bilezik",
+    "material": "Altın",
+    "brand": "avira",
+    "price": 34525,
+    "originalPrice": 43156,
+    "image": 4,
+    "color": "Sarı Altın",
+    "karat": "22 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "verdant",
+    "gift": "anneler-gunu",
+    "description": "Altın Çapraz Bilezik · Sarı Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.6,
+    "stock": 12,
+    "sameDay": false,
+    "designs": [
+      "Tasarım",
+      "Koleksiyon"
+    ]
+  },
+  {
     "id": "LUN-0051",
-    "name": "Işıltı Altın Halhal",
+    "name": "Altın Boncuk Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "avira",
@@ -1322,23 +1340,23 @@
     "originalPrice": 11875,
     "image": 5,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "aurora",
     "gift": "anneler-gunu",
-    "description": "Işıltı koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Boncuk Halhal · Sarı Altın tonlarında, boncuk tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 3,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Boncuk"
+    ]
   },
   {
     "id": "LUN-0052",
-    "name": "Sonsuz Altın Halhal",
+    "name": "Altın İkili Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "orva",
@@ -1348,21 +1366,21 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "verdant",
     "gift": "sevgililer-gunu",
-    "description": "Sonsuz koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın İkili Halhal · Beyaz Altın tonlarında, i̇kili tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 4,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "İkili"
+    ]
   },
   {
     "id": "LUN-0053",
-    "name": "Zarafet Altın Halhal",
+    "name": "Altın Kalp Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "mira",
@@ -1370,23 +1388,23 @@
     "originalPrice": 12050,
     "image": 5,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "celeste",
     "gift": "babalar-gunu",
-    "description": "Zarafet koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Kalp Halhal · Rose Altın tonlarında, kalp tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 5,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Kalp"
+    ]
   },
   {
     "id": "LUN-0054",
-    "name": "Luna Altın Halhal",
+    "name": "Altın Güneş Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "lunera",
@@ -1394,23 +1412,23 @@
     "originalPrice": 16656,
     "image": 5,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "heritage",
     "gift": "yeni-yil",
-    "description": "Luna koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Güneş Halhal · Sarı Altın tonlarında, güneş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 6,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Güneş"
+    ]
   },
   {
     "id": "LUN-0055",
-    "name": "İnci Dokunuş Altın Halhal",
+    "name": "Altın Yaprak Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "aurea",
@@ -1418,23 +1436,23 @@
     "originalPrice": 14600,
     "image": 5,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "minimal",
     "gift": "dogum-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Yaprak Halhal · Beyaz Altın tonlarında, yaprak tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 7,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Yaprak"
+    ]
   },
   {
     "id": "LUN-0056",
-    "name": "Yıldız Altın Halhal",
+    "name": "Altın Yıldız Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "velin",
@@ -1442,47 +1460,47 @@
     "originalPrice": 15875,
     "image": 5,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "royal",
-    "gift": "yenidogan",
-    "description": "Yıldız koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Altın Yıldız Halhal · Rose Altın tonlarında, yıldız tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 8,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Yıldız"
+    ]
   },
   {
     "id": "LUN-0057",
-    "name": "Duru Gümüş Halhal",
+    "name": "Altın Damla Halhal",
     "category": "halhal",
-    "material": "Gümüş",
+    "material": "Altın",
     "brand": "solis",
     "price": 17150,
     "originalPrice": 21438,
     "image": 5,
-    "color": "Gümüş",
-    "karat": "925 Ayar",
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "monte",
     "gift": "evlilik-yildonumu",
-    "description": "Duru koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Damla Halhal · Sarı Altın tonlarında, damla tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 9,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Damla"
+    ]
   },
   {
     "id": "LUN-0058",
-    "name": "Ahenk Altın Halhal",
+    "name": "Altın Damla Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "nacre",
@@ -1492,21 +1510,21 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "geometri",
     "gift": "dugun",
-    "description": "Ahenk koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Damla Halhal · Beyaz Altın tonlarında, damla tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Damla"
+    ]
   },
   {
     "id": "LUN-0059",
-    "name": "Nova Altın Halhal",
+    "name": "Altın Ay ve Yıldız Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "avira",
@@ -1514,23 +1532,23 @@
     "originalPrice": 19700,
     "image": 5,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
     "collection": "aurora",
     "gift": "anneler-gunu",
-    "description": "Nova koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Ay ve Yıldız Halhal · Rose Altın tonlarında, ay ve yıldız tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Ay ve Yıldız"
+    ]
   },
   {
     "id": "LUN-0060",
-    "name": "Sedef Altın Halhal",
+    "name": "Altın Nazar Halhal",
     "category": "halhal",
     "material": "Altın",
     "brand": "orva",
@@ -1538,23 +1556,23 @@
     "originalPrice": 26219,
     "image": 5,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "Standart"
     ],
-    "collection": "verdant",
+    "collection": "monte",
     "gift": "sevgililer-gunu",
-    "description": "Sedef koleksiyonunun özgün halhal tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Nazar Halhal · Sarı Altın tonlarında, aqua tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 12,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Aqua"
+    ]
   },
   {
     "id": "LUN-0061",
-    "name": "Işıltı Altın Erkek",
+    "name": "Altın Erkek Oniks Yüzük",
     "category": "erkek",
     "material": "Altın",
     "brand": "orva",
@@ -1572,8 +1590,8 @@
       "20"
     ],
     "collection": "aurora",
-    "gift": "sevgililer-gunu",
-    "description": "Işıltı koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Oniks Yüzük · Sarı Altın tonlarında, yüzük tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 3,
     "sameDay": true,
@@ -1583,36 +1601,36 @@
   },
   {
     "id": "LUN-0062",
-    "name": "Sonsuz Altın Erkek",
+    "name": "Gümüş Erkek Zincir Bileklik",
     "category": "erkek",
-    "material": "Altın",
+    "material": "Gümüş",
     "brand": "mira",
     "price": 11725,
     "originalPrice": 11725,
     "image": 6,
-    "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "color": "Gümüş",
+    "karat": "925 Ayar",
     "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "verdant",
-    "gift": "babalar-gunu",
-    "description": "Sonsuz koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Gümüş Erkek Zincir Bileklik · Gümüş tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 4,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
+      "Zincir",
+      "Erkek zincir",
+      "Yılbaşı",
       "Bileklik"
     ]
   },
   {
     "id": "LUN-0063",
-    "name": "Zarafet Altın Erkek",
+    "name": "Altın Erkek Plaka Kolye",
     "category": "erkek",
     "material": "Altın",
     "brand": "lunera",
@@ -1620,28 +1638,26 @@
     "originalPrice": 13000,
     "image": 6,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "celeste",
-    "gift": "yeni-yil",
-    "description": "Zarafet koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Plaka Kolye · Rose Altın tonlarında, kişiselleştirilmiş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 5,
     "sameDay": true,
     "designs": [
+      "Kişiselleştirilmiş",
       "Kolye"
     ]
   },
   {
     "id": "LUN-0064",
-    "name": "Luna Altın Erkek",
+    "name": "Altın Erkek Kol Düğmesi",
     "category": "erkek",
     "material": "Altın",
     "brand": "aurea",
@@ -1649,87 +1665,29 @@
     "originalPrice": 17844,
     "image": 6,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
+      "Standart"
     ],
     "collection": "heritage",
-    "gift": "dogum-gunu",
-    "description": "Luna koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Kol Düğmesi · Sarı Altın tonlarında, aksesuar tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 6,
     "sameDay": false,
     "designs": [
-      "Aksesuar"
+      "Aksesuar",
+      "Kol Düğmesi"
     ]
   },
   {
     "id": "LUN-0065",
-    "name": "İnci Dokunuş Altın Erkek",
+    "name": "Gümüş Erkek Sade Yüzük",
     "category": "erkek",
-    "material": "Altın",
+    "material": "Gümüş",
     "brand": "velin",
     "price": 15550,
     "originalPrice": 15550,
-    "image": 6,
-    "color": "Beyaz Altın",
-    "karat": "18 Ayar",
-    "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
-    ],
-    "collection": "minimal",
-    "gift": "yenidogan",
-    "description": "İnci Dokunuş koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 5.0,
-    "stock": 7,
-    "sameDay": true,
-    "designs": []
-  },
-  {
-    "id": "LUN-0066",
-    "name": "Yıldız Altın Erkek",
-    "category": "erkek",
-    "material": "Altın",
-    "brand": "solis",
-    "price": 16825,
-    "originalPrice": 16825,
-    "image": 6,
-    "color": "Rose Altın",
-    "karat": "22 Ayar",
-    "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
-    ],
-    "collection": "royal",
-    "gift": "evlilik-yildonumu",
-    "description": "Yıldız koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.0,
-    "stock": 8,
-    "sameDay": false,
-    "designs": []
-  },
-  {
-    "id": "LUN-0067",
-    "name": "Duru Gümüş Erkek",
-    "category": "erkek",
-    "material": "Gümüş",
-    "brand": "nacre",
-    "price": 18100,
-    "originalPrice": 22625,
     "image": 6,
     "color": "Gümüş",
     "karat": "925 Ayar",
@@ -1741,56 +1699,53 @@
       "18",
       "20"
     ],
-    "collection": "monte",
-    "gift": "dugun",
-    "description": "Duru koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.1,
-    "stock": 9,
+    "collection": "minimal",
+    "gift": "babalar-gunu",
+    "description": "Gümüş Erkek Sade Yüzük · Gümüş tonlarında, yüzük tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 5.0,
+    "stock": 7,
     "sameDay": true,
     "designs": [
-      "Yüzük",
-      "Bileklik",
-      "Kolye",
-      "Aksesuar"
+      "Yüzük"
     ]
   },
   {
-    "id": "LUN-0068",
-    "name": "Ahenk Altın Erkek",
+    "id": "LUN-0066",
+    "name": "Altın Erkek Kelepçe Bileklik",
     "category": "erkek",
     "material": "Altın",
-    "brand": "avira",
-    "price": 19375,
-    "originalPrice": 19375,
-    "image": 6,
-    "color": "Beyaz Altın",
-    "karat": "18 Ayar",
-    "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
-    ],
-    "collection": "geometri",
-    "gift": "anneler-gunu",
-    "description": "Ahenk koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.2,
-    "stock": 10,
-    "sameDay": false,
-    "designs": []
-  },
-  {
-    "id": "LUN-0069",
-    "name": "Nova Altın Erkek",
-    "category": "erkek",
-    "material": "Altın",
-    "brand": "orva",
-    "price": 20650,
-    "originalPrice": 20650,
+    "brand": "solis",
+    "price": 16825,
+    "originalPrice": 16825,
     "image": 6,
     "color": "Rose Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "17 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "collection": "monte",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Kelepçe Bileklik · Rose Altın tonlarında, cuff tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.0,
+    "stock": 8,
+    "sameDay": true,
+    "designs": [
+      "Cuff",
+      "Bileklik"
+    ]
+  },
+  {
+    "id": "LUN-0067",
+    "name": "Altın Erkek Mühür Yüzük",
+    "category": "erkek",
+    "material": "Altın",
+    "brand": "nacre",
+    "price": 18100,
+    "originalPrice": 22625,
+    "image": 6,
+    "color": "Sarı Altın",
     "karat": "22 Ayar",
     "sizes": [
       "10",
@@ -1800,24 +1755,54 @@
       "18",
       "20"
     ],
-    "collection": "aurora",
-    "gift": "sevgililer-gunu",
-    "description": "Nova koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.3,
-    "stock": 11,
+    "collection": "monte",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Mühür Yüzük · Sarı Altın tonlarında, yüzük tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.1,
+    "stock": 9,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Yüzük"
+    ]
   },
   {
-    "id": "LUN-0070",
-    "name": "Sedef Altın Erkek",
+    "id": "LUN-0068",
+    "name": "Gümüş Erkek Zincir Kolye",
+    "category": "erkek",
+    "material": "Gümüş",
+    "brand": "avira",
+    "price": 19375,
+    "originalPrice": 19375,
+    "image": 6,
+    "color": "Gümüş",
+    "karat": "925 Ayar",
+    "sizes": [
+      "42 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "collection": "geometri",
+    "gift": "babalar-gunu",
+    "description": "Gümüş Erkek Zincir Kolye · Gümüş tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.2,
+    "stock": 10,
+    "sameDay": true,
+    "designs": [
+      "Zincir",
+      "Erkek zincir",
+      "Kolye"
+    ]
+  },
+  {
+    "id": "LUN-0069",
+    "name": "Altın Erkek Geometrik Yüzük",
     "category": "erkek",
     "material": "Altın",
-    "brand": "mira",
-    "price": 21925,
-    "originalPrice": 27406,
+    "brand": "orva",
+    "price": 20650,
+    "originalPrice": 20650,
     "image": 6,
-    "color": "Sarı Altın",
+    "color": "Rose Altın",
     "karat": "14 Ayar",
     "sizes": [
       "10",
@@ -1827,17 +1812,48 @@
       "18",
       "20"
     ],
-    "collection": "verdant",
+    "collection": "geometri",
     "gift": "babalar-gunu",
-    "description": "Sedef koleksiyonunun özgün erkek tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Erkek Geometrik Yüzük · Rose Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.3,
+    "stock": 11,
+    "sameDay": true,
+    "designs": [
+      "Tasarım",
+      "Yüzük"
+    ]
+  },
+  {
+    "id": "LUN-0070",
+    "name": "Altın Erkek Gurmet Bileklik",
+    "category": "erkek",
+    "material": "Altın",
+    "brand": "mira",
+    "price": 21925,
+    "originalPrice": 27406,
+    "image": 6,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "17 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "collection": "monte",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Gurmet Bileklik · Sarı Altın tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 12,
-    "sameDay": false,
-    "designs": []
+    "sameDay": true,
+    "designs": [
+      "Zincir",
+      "Erkek zincir",
+      "Bileklik"
+    ]
   },
   {
     "id": "LUN-0071",
-    "name": "Işıltı Altın Çocuk",
+    "name": "Altın Çocuk Kalp Bileklik",
     "category": "cocuk",
     "material": "Altın",
     "brand": "mira",
@@ -1847,11 +1863,11 @@
     "color": "Sarı Altın",
     "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "aurora",
-    "gift": "babalar-gunu",
-    "description": "Işıltı koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Kalp Bileklik · Sarı Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 3,
     "sameDay": true,
@@ -1861,7 +1877,7 @@
   },
   {
     "id": "LUN-0072",
-    "name": "Sonsuz Altın Çocuk",
+    "name": "Altın Çocuk Kelebek Küpe",
     "category": "cocuk",
     "material": "Altın",
     "brand": "lunera",
@@ -1871,11 +1887,11 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "verdant",
-    "gift": "yeni-yil",
-    "description": "Sonsuz koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Kelebek Küpe · Beyaz Altın tonlarında, küpe tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 4,
     "sameDay": false,
@@ -1885,7 +1901,7 @@
   },
   {
     "id": "LUN-0073",
-    "name": "Zarafet Altın Çocuk",
+    "name": "Altın Çocuk Tavşan Kolye",
     "category": "cocuk",
     "material": "Altın",
     "brand": "aurea",
@@ -1893,23 +1909,24 @@
     "originalPrice": 13950,
     "image": 7,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "celeste",
-    "gift": "dogum-gunu",
-    "description": "Zarafet koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Çocuk Tavşan Kolye · Rose Altın tonlarında, yılbaşı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 5,
     "sameDay": true,
     "designs": [
+      "Yılbaşı",
       "Kolye"
     ]
   },
   {
     "id": "LUN-0074",
-    "name": "Luna Altın Çocuk",
+    "name": "Altın Çocuk Gökkuşağı Bileklik",
     "category": "cocuk",
     "material": "Altın",
     "brand": "velin",
@@ -1917,21 +1934,23 @@
     "originalPrice": 19031,
     "image": 7,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "heritage",
     "gift": "yenidogan",
-    "description": "Luna koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Çocuk Gökkuşağı Bileklik · Sarı Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 6,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Bileklik"
+    ]
   },
   {
     "id": "LUN-0075",
-    "name": "İnci Dokunuş Altın Çocuk",
+    "name": "Altın Çocuk Ay Kolye",
     "category": "cocuk",
     "material": "Altın",
     "brand": "solis",
@@ -1939,21 +1958,23 @@
     "originalPrice": 16500,
     "image": 7,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "minimal",
-    "gift": "evlilik-yildonumu",
-    "description": "İnci Dokunuş koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Ay Kolye · Beyaz Altın tonlarında, kolye tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 7,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Kolye"
+    ]
   },
   {
     "id": "LUN-0076",
-    "name": "Yıldız Altın Çocuk",
+    "name": "Altın Çocuk Uğur Böceği Küpe",
     "category": "cocuk",
     "material": "Altın",
     "brand": "nacre",
@@ -1961,47 +1982,47 @@
     "originalPrice": 17775,
     "image": 7,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "royal",
-    "gift": "dugun",
-    "description": "Yıldız koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Uğur Böceği Küpe · Rose Altın tonlarında, küpe tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 8,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Küpe"
+    ]
   },
   {
     "id": "LUN-0077",
-    "name": "Duru Gümüş Çocuk",
+    "name": "Altın Çocuk Yıldız Bileklik",
     "category": "cocuk",
-    "material": "Gümüş",
+    "material": "Altın",
     "brand": "avira",
     "price": 19050,
     "originalPrice": 23812,
     "image": 7,
-    "color": "Gümüş",
-    "karat": "925 Ayar",
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "monte",
-    "gift": "anneler-gunu",
-    "description": "Duru koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Yıldız Bileklik · Sarı Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 9,
     "sameDay": true,
     "designs": [
-      "Bileklik",
-      "Küpe",
-      "Kolye"
+      "Bileklik"
     ]
   },
   {
     "id": "LUN-0078",
-    "name": "Ahenk Altın Çocuk",
+    "name": "Altın Çocuk Ayıcık Kolye",
     "category": "cocuk",
     "material": "Altın",
     "brand": "orva",
@@ -2011,19 +2032,21 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "geometri",
-    "gift": "sevgililer-gunu",
-    "description": "Ahenk koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Ayıcık Kolye · Beyaz Altın tonlarında, kolye tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Kolye"
+    ]
   },
   {
     "id": "LUN-0079",
-    "name": "Nova Altın Çocuk",
+    "name": "Altın Çocuk Çiçek Küpe",
     "category": "cocuk",
     "material": "Altın",
     "brand": "mira",
@@ -2031,21 +2054,23 @@
     "originalPrice": 21600,
     "image": 7,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "aurora",
-    "gift": "babalar-gunu",
-    "description": "Nova koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Çiçek Küpe · Rose Altın tonlarında, küpe tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Küpe"
+    ]
   },
   {
     "id": "LUN-0080",
-    "name": "Sedef Altın Çocuk",
+    "name": "Altın Çocuk Papatya Bileklik",
     "category": "cocuk",
     "material": "Altın",
     "brand": "lunera",
@@ -2053,29 +2078,31 @@
     "originalPrice": 28594,
     "image": 7,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart"
+      "Çocuk"
     ],
     "collection": "verdant",
-    "gift": "yeni-yil",
-    "description": "Sedef koleksiyonunun özgün çocuk tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Papatya Bileklik · Sarı Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 12,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Bileklik"
+    ]
   },
   {
     "id": "LUN-0081",
-    "name": "Işıltı Pırlanta Alyans",
+    "name": "Altın Mat Alyans",
     "category": "alyans",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "lunera",
     "price": 26850,
     "originalPrice": 33562,
     "image": 8,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2086,15 +2113,17 @@
     ],
     "collection": "aurora",
     "gift": "yeni-yil",
-    "description": "Işıltı koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Mat Alyans · Sarı Altın tonlarında, mat tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 3,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Mat"
+    ]
   },
   {
     "id": "LUN-0082",
-    "name": "Sonsuz Altın Alyans",
+    "name": "Altın Klasik Alyans",
     "category": "alyans",
     "material": "Altın",
     "brand": "aurea",
@@ -2112,16 +2141,18 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "dogum-gunu",
-    "description": "Sonsuz koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Altın Klasik Alyans · Beyaz Altın tonlarında, klasik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 4,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Klasik"
+    ]
   },
   {
     "id": "LUN-0083",
-    "name": "Zarafet Altın Alyans",
+    "name": "Altın Bombeli Alyans",
     "category": "alyans",
     "material": "Altın",
     "brand": "velin",
@@ -2129,33 +2160,6 @@
     "originalPrice": 14900,
     "image": 8,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
-    "sizes": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18",
-      "20"
-    ],
-    "collection": "celeste",
-    "gift": "yenidogan",
-    "description": "Zarafet koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
-    "rating": 4.6,
-    "stock": 5,
-    "sameDay": true,
-    "designs": []
-  },
-  {
-    "id": "LUN-0084",
-    "name": "Luna Pırlanta Alyans",
-    "category": "alyans",
-    "material": "Pırlanta",
-    "brand": "solis",
-    "price": 30675,
-    "originalPrice": 38344,
-    "image": 8,
-    "color": "Sarı Altın",
     "karat": "14 Ayar",
     "sizes": [
       "10",
@@ -2165,25 +2169,56 @@
       "18",
       "20"
     ],
+    "collection": "celeste",
+    "gift": "dogum-gunu",
+    "description": "Altın Bombeli Alyans · Rose Altın tonlarında, bombeli tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.6,
+    "stock": 5,
+    "sameDay": true,
+    "designs": [
+      "Bombeli"
+    ]
+  },
+  {
+    "id": "LUN-0084",
+    "name": "Altın Çizgili Alyans",
+    "category": "alyans",
+    "material": "Altın",
+    "brand": "solis",
+    "price": 30675,
+    "originalPrice": 38344,
+    "image": 8,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
     "collection": "heritage",
-    "gift": "evlilik-yildonumu",
-    "description": "Luna koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Altın Çizgili Alyans · Sarı Altın tonlarında, çizgili tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 6,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Çizgili"
+    ]
   },
   {
     "id": "LUN-0085",
-    "name": "İnci Dokunuş Altın Alyans",
+    "name": "Pırlanta Taşlı Alyans",
     "category": "alyans",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "nacre",
     "price": 17450,
     "originalPrice": 17450,
     "image": 8,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2194,15 +2229,17 @@
     ],
     "collection": "minimal",
     "gift": "dugun",
-    "description": "İnci Dokunuş koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Taşlı Alyans · Beyaz Altın tonlarında, taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 7,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Taşlı"
+    ]
   },
   {
     "id": "LUN-0086",
-    "name": "Yıldız Altın Alyans",
+    "name": "Altın Çift Sıra Alyans",
     "category": "alyans",
     "material": "Altın",
     "brand": "avira",
@@ -2210,7 +2247,7 @@
     "originalPrice": 18725,
     "image": 8,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2220,18 +2257,20 @@
       "20"
     ],
     "collection": "royal",
-    "gift": "anneler-gunu",
-    "description": "Yıldız koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Altın Çift Sıra Alyans · Rose Altın tonlarında, çift sıra tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 8,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Çift Sıra"
+    ]
   },
   {
     "id": "LUN-0087",
-    "name": "Duru Pırlanta Alyans",
+    "name": "Altın Geometrik Alyans",
     "category": "alyans",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "orva",
     "price": 34500,
     "originalPrice": 43125,
@@ -2246,19 +2285,21 @@
       "18",
       "20"
     ],
-    "collection": "monte",
+    "collection": "geometri",
     "gift": "sevgililer-gunu",
-    "description": "Duru koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Geometrik Alyans · Sarı Altın tonlarında, tasarım tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 9,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tasarım"
+    ]
   },
   {
     "id": "LUN-0088",
-    "name": "Ahenk Altın Alyans",
+    "name": "Pırlanta Yarımtur Alyans",
     "category": "alyans",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "mira",
     "price": 21275,
     "originalPrice": 21275,
@@ -2274,16 +2315,18 @@
       "20"
     ],
     "collection": "geometri",
-    "gift": "babalar-gunu",
-    "description": "Ahenk koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Pırlanta Yarımtur Alyans · Beyaz Altın tonlarında, yarımtur tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Yarımtur"
+    ]
   },
   {
     "id": "LUN-0089",
-    "name": "Nova Altın Alyans",
+    "name": "Altın Diyagonal Alyans",
     "category": "alyans",
     "material": "Altın",
     "brand": "lunera",
@@ -2291,7 +2334,7 @@
     "originalPrice": 22550,
     "image": 8,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2302,23 +2345,25 @@
     ],
     "collection": "aurora",
     "gift": "yeni-yil",
-    "description": "Nova koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Diyagonal Alyans · Rose Altın tonlarında, yılbaşı tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Yılbaşı"
+    ]
   },
   {
     "id": "LUN-0090",
-    "name": "Sedef Pırlanta Alyans",
+    "name": "Altın Dalga Alyans",
     "category": "alyans",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "aurea",
     "price": 38325,
     "originalPrice": 47906,
     "image": 8,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2328,16 +2373,18 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "dogum-gunu",
-    "description": "Sedef koleksiyonunun özgün alyans tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Altın Dalga Alyans · Sarı Altın tonlarında, dalga tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 12,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Dalga"
+    ]
   },
   {
     "id": "LUN-0091",
-    "name": "Işıltı Pırlanta Tektaş",
+    "name": "Pırlanta Klasik Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "aurea",
@@ -2356,15 +2403,17 @@
     ],
     "collection": "aurora",
     "gift": "dogum-gunu",
-    "description": "Işıltı koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Klasik Tektaş Yüzük · Sarı Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 3,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0092",
-    "name": "Sonsuz Pırlanta Tektaş",
+    "name": "Pırlanta Prenses Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "velin",
@@ -2382,16 +2431,18 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "yenidogan",
-    "description": "Sonsuz koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Pırlanta Prenses Tektaş Yüzük · Beyaz Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 4,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0093",
-    "name": "Zarafet Pırlanta Tektaş",
+    "name": "Pırlanta Damla Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "solis",
@@ -2399,7 +2450,7 @@
     "originalPrice": 30350,
     "image": 0,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2410,15 +2461,17 @@
     ],
     "collection": "celeste",
     "gift": "evlilik-yildonumu",
-    "description": "Zarafet koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Damla Tektaş Yüzük · Rose Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 5,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0094",
-    "name": "Luna Pırlanta Tektaş",
+    "name": "Pırlanta Baget Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "nacre",
@@ -2426,7 +2479,7 @@
     "originalPrice": 39531,
     "image": 0,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2436,16 +2489,20 @@
       "20"
     ],
     "collection": "heritage",
-    "gift": "dugun",
-    "description": "Luna koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Baget Tektaş Yüzük · Sarı Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 6,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Tektaş",
+      "Baget",
+      "Yılbaşı"
+    ]
   },
   {
     "id": "LUN-0095",
-    "name": "İnci Dokunuş Pırlanta Tektaş",
+    "name": "Pırlanta Hale Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "avira",
@@ -2453,7 +2510,7 @@
     "originalPrice": 32900,
     "image": 0,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2464,15 +2521,18 @@
     ],
     "collection": "minimal",
     "gift": "anneler-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Hale Tektaş Yüzük · Beyaz Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 7,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tektaş",
+      "Tasarım"
+    ]
   },
   {
     "id": "LUN-0096",
-    "name": "Yıldız Pırlanta Tektaş",
+    "name": "Pırlanta Markiz Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "orva",
@@ -2480,7 +2540,7 @@
     "originalPrice": 34175,
     "image": 0,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2491,15 +2551,17 @@
     ],
     "collection": "royal",
     "gift": "sevgililer-gunu",
-    "description": "Yıldız koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Markiz Tektaş Yüzük · Rose Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 8,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0097",
-    "name": "Duru Pırlanta Tektaş",
+    "name": "Pırlanta Kalp Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "mira",
@@ -2518,15 +2580,17 @@
     ],
     "collection": "monte",
     "gift": "babalar-gunu",
-    "description": "Duru koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Kalp Tektaş Yüzük · Sarı Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 9,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0098",
-    "name": "Ahenk Pırlanta Tektaş",
+    "name": "Pırlanta Yuvarlak Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "lunera",
@@ -2545,15 +2609,17 @@
     ],
     "collection": "geometri",
     "gift": "yeni-yil",
-    "description": "Ahenk koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Yuvarlak Tektaş Yüzük · Beyaz Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0099",
-    "name": "Nova Pırlanta Tektaş",
+    "name": "Pırlanta Baget Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "aurea",
@@ -2561,7 +2627,7 @@
     "originalPrice": 38000,
     "image": 0,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2572,15 +2638,18 @@
     ],
     "collection": "aurora",
     "gift": "dogum-gunu",
-    "description": "Nova koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Baget Tektaş Yüzük · Rose Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Tektaş",
+      "Baget"
+    ]
   },
   {
     "id": "LUN-0100",
-    "name": "Sedef Pırlanta Tektaş",
+    "name": "Pırlanta Oval Tektaş Yüzük",
     "category": "tektas",
     "material": "Pırlanta",
     "brand": "velin",
@@ -2588,7 +2657,7 @@
     "originalPrice": 49094,
     "image": 0,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "10",
       "12",
@@ -2598,30 +2667,32 @@
       "20"
     ],
     "collection": "verdant",
-    "gift": "yenidogan",
-    "description": "Sedef koleksiyonunun özgün tektaş tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Pırlanta Oval Tektaş Yüzük · Sarı Altın tonlarında, tektaş tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 12,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Tektaş"
+    ]
   },
   {
     "id": "LUN-0101",
-    "name": "Işıltı Pırlanta Düğün Seti",
+    "name": "Altın Damla Düğün Seti",
     "category": "dugun-seti",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "velin",
     "price": 28750,
     "originalPrice": 35938,
     "image": 10,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "aurora",
-    "gift": "yenidogan",
-    "description": "Işıltı koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dogum-gunu",
+    "description": "Altın Damla Düğün Seti · Sarı Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 3,
     "sameDay": true,
@@ -2631,9 +2702,9 @@
   },
   {
     "id": "LUN-0102",
-    "name": "Sonsuz Altın Düğün Seti",
+    "name": "Pırlanta Yaprak Düğün Seti",
     "category": "dugun-seti",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "solis",
     "price": 15525,
     "originalPrice": 15525,
@@ -2644,8 +2715,8 @@
       "Standart"
     ],
     "collection": "verdant",
-    "gift": "evlilik-yildonumu",
-    "description": "Sonsuz koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Pırlanta Yaprak Düğün Seti · Beyaz Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 4,
     "sameDay": false,
@@ -2655,7 +2726,7 @@
   },
   {
     "id": "LUN-0103",
-    "name": "Zarafet Altın Düğün Seti",
+    "name": "Altın Üçgen Düğün Seti",
     "category": "dugun-seti",
     "material": "Altın",
     "brand": "nacre",
@@ -2663,23 +2734,23 @@
     "originalPrice": 16800,
     "image": 10,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "Standart"
     ],
-    "collection": "celeste",
+    "collection": "geometri",
     "gift": "dugun",
-    "description": "Zarafet koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Üçgen Düğün Seti · Rose Altın tonlarında, mini set tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 5,
     "sameDay": true,
     "designs": [
-      "Mini Set"
+      "Mini set"
     ]
   },
   {
     "id": "LUN-0104",
-    "name": "Luna Pırlanta Düğün Seti",
+    "name": "Pırlanta Tektaş Düğün Seti",
     "category": "dugun-seti",
     "material": "Pırlanta",
     "brand": "avira",
@@ -2687,69 +2758,74 @@
     "originalPrice": 40719,
     "image": 10,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "heritage",
-    "gift": "anneler-gunu",
-    "description": "Luna koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Pırlanta Tektaş Düğün Seti · Sarı Altın tonlarında, mini set tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 6,
     "sameDay": false,
     "designs": [
-      "Mini Set"
+      "Mini set"
     ]
   },
   {
     "id": "LUN-0105",
-    "name": "İnci Dokunuş Altın Düğün Seti",
+    "name": "Pırlanta Baget Düğün Seti",
     "category": "dugun-seti",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "orva",
     "price": 19350,
     "originalPrice": 19350,
     "image": 10,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "minimal",
     "gift": "sevgililer-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Pırlanta Baget Düğün Seti · Beyaz Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 7,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Baget",
+      "Mini set"
+    ]
   },
   {
     "id": "LUN-0106",
-    "name": "Yıldız Altın Düğün Seti",
+    "name": "Pırlanta Çiçek Düğün Seti",
     "category": "dugun-seti",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "mira",
     "price": 20625,
     "originalPrice": 20625,
     "image": 10,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "royal",
-    "gift": "babalar-gunu",
-    "description": "Yıldız koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Pırlanta Çiçek Düğün Seti · Rose Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 8,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Düğün"
+    ]
   },
   {
     "id": "LUN-0107",
-    "name": "Duru Pırlanta Düğün Seti",
+    "name": "Altın Güneş Düğün Seti",
     "category": "dugun-seti",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "lunera",
     "price": 36400,
     "originalPrice": 45500,
@@ -2761,17 +2837,19 @@
     ],
     "collection": "monte",
     "gift": "yeni-yil",
-    "description": "Duru koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Güneş Düğün Seti · Sarı Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 9,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Düğün"
+    ]
   },
   {
     "id": "LUN-0108",
-    "name": "Ahenk Altın Düğün Seti",
+    "name": "Pırlanta Hale Düğün Seti",
     "category": "dugun-seti",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "aurea",
     "price": 23175,
     "originalPrice": 23175,
@@ -2782,76 +2860,83 @@
       "Standart"
     ],
     "collection": "geometri",
-    "gift": "dogum-gunu",
-    "description": "Ahenk koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Pırlanta Hale Düğün Seti · Beyaz Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Düğün"
+    ]
   },
   {
     "id": "LUN-0109",
-    "name": "Nova Altın Düğün Seti",
+    "name": "Pırlanta Yaprak Düğün Seti",
     "category": "dugun-seti",
-    "material": "Altın",
+    "material": "Pırlanta",
     "brand": "velin",
     "price": 24450,
     "originalPrice": 24450,
     "image": 10,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "aurora",
-    "gift": "yenidogan",
-    "description": "Nova koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Pırlanta Yaprak Düğün Seti · Rose Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Düğün",
+      "Yılbaşı"
+    ]
   },
   {
     "id": "LUN-0110",
-    "name": "Sedef Pırlanta Düğün Seti",
+    "name": "Altın Damla Düğün Seti",
     "category": "dugun-seti",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "solis",
     "price": 40225,
     "originalPrice": 50281,
     "image": 10,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
       "Standart"
     ],
     "collection": "verdant",
-    "gift": "evlilik-yildonumu",
-    "description": "Sedef koleksiyonunun özgün düğün seti tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "dugun",
+    "description": "Altın Damla Düğün Seti · Sarı Altın tonlarında, düğün tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.0,
     "stock": 12,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Düğün"
+    ]
   },
   {
     "id": "LUN-0111",
-    "name": "Işıltı Pırlanta Zincir",
+    "name": "Altın Halka Zincir Kolye",
     "category": "zincir",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "solis",
     "price": 29700,
     "originalPrice": 37125,
     "image": 11,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
-    "collection": "aurora",
+    "collection": "monte",
     "gift": "evlilik-yildonumu",
-    "description": "Işıltı koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Halka Zincir Kolye · Sarı Altın tonlarında, kolye tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.1,
     "stock": 3,
     "sameDay": true,
@@ -2861,7 +2946,7 @@
   },
   {
     "id": "LUN-0112",
-    "name": "Sonsuz Altın Zincir",
+    "name": "Altın İnce Zincir Kolye",
     "category": "zincir",
     "material": "Altın",
     "brand": "nacre",
@@ -2871,13 +2956,13 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "verdant",
     "gift": "dugun",
-    "description": "Sonsuz koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın İnce Zincir Kolye · Beyaz Altın tonlarında, kolye tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.2,
     "stock": 4,
     "sameDay": false,
@@ -2887,7 +2972,7 @@
   },
   {
     "id": "LUN-0113",
-    "name": "Zarafet Altın Zincir",
+    "name": "Altın Halka Zincir Bileklik",
     "category": "zincir",
     "material": "Altın",
     "brand": "avira",
@@ -2895,15 +2980,15 @@
     "originalPrice": 17750,
     "image": 11,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "celeste",
     "gift": "anneler-gunu",
-    "description": "Zarafet koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Halka Zincir Bileklik · Rose Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.3,
     "stock": 5,
     "sameDay": true,
@@ -2913,33 +2998,34 @@
   },
   {
     "id": "LUN-0114",
-    "name": "Luna Pırlanta Zincir",
+    "name": "Altın Gurmet Zincir Bileklik",
     "category": "zincir",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "orva",
     "price": 33525,
     "originalPrice": 41906,
     "image": 11,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
-    "collection": "heritage",
+    "collection": "monte",
     "gift": "sevgililer-gunu",
-    "description": "Luna koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Gurmet Zincir Bileklik · Sarı Altın tonlarında, gurmet tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.4,
     "stock": 6,
-    "sameDay": false,
+    "sameDay": true,
     "designs": [
+      "Gurmet",
       "Bileklik"
     ]
   },
   {
     "id": "LUN-0115",
-    "name": "İnci Dokunuş Altın Zincir",
+    "name": "Altın Gurmet Zincir Kolye",
     "category": "zincir",
     "material": "Altın",
     "brand": "mira",
@@ -2947,25 +3033,26 @@
     "originalPrice": 20300,
     "image": 11,
     "color": "Beyaz Altın",
-    "karat": "18 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
-    "collection": "minimal",
+    "collection": "monte",
     "gift": "babalar-gunu",
-    "description": "İnci Dokunuş koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Gurmet Zincir Kolye · Beyaz Altın tonlarında, gurmet tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.5,
     "stock": 7,
     "sameDay": true,
     "designs": [
-      "Gurmet"
+      "Gurmet",
+      "Kolye"
     ]
   },
   {
     "id": "LUN-0116",
-    "name": "Yıldız Altın Zincir",
+    "name": "Altın Örgü Zincir Kolye",
     "category": "zincir",
     "material": "Altın",
     "brand": "lunera",
@@ -2973,51 +3060,54 @@
     "originalPrice": 21575,
     "image": 11,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "royal",
     "gift": "yeni-yil",
-    "description": "Yıldız koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Örgü Zincir Kolye · Rose Altın tonlarında, örgü tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.6,
     "stock": 8,
     "sameDay": false,
     "designs": [
-      "Örgü"
+      "Örgü",
+      "Kolye"
     ]
   },
   {
     "id": "LUN-0117",
-    "name": "Duru Pırlanta Zincir",
+    "name": "Altın Gurmet Zincir Kolye",
     "category": "zincir",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "aurea",
     "price": 37350,
     "originalPrice": 46688,
     "image": 11,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "22 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "monte",
-    "gift": "dogum-gunu",
-    "description": "Duru koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "gift": "yeni-yil",
+    "description": "Altın Gurmet Zincir Kolye · Sarı Altın tonlarında, gurmet tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.7,
     "stock": 9,
     "sameDay": true,
     "designs": [
-      "Gurmet"
+      "Gurmet",
+      "Yılbaşı",
+      "Kolye"
     ]
   },
   {
     "id": "LUN-0118",
-    "name": "Ahenk Altın Zincir",
+    "name": "Altın Ataç Zincir Bileklik",
     "category": "zincir",
     "material": "Altın",
     "brand": "velin",
@@ -3027,21 +3117,23 @@
     "color": "Beyaz Altın",
     "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
-    "collection": "geometri",
-    "gift": "yenidogan",
-    "description": "Ahenk koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "collection": "monte",
+    "gift": "dogum-gunu",
+    "description": "Altın Ataç Zincir Bileklik · Beyaz Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.8,
     "stock": 10,
     "sameDay": false,
-    "designs": []
+    "designs": [
+      "Bileklik"
+    ]
   },
   {
     "id": "LUN-0119",
-    "name": "Nova Altın Zincir",
+    "name": "Altın Burgu Zincir Bileklik",
     "category": "zincir",
     "material": "Altın",
     "brand": "solis",
@@ -3049,44 +3141,455 @@
     "originalPrice": 25400,
     "image": 11,
     "color": "Rose Altın",
-    "karat": "22 Ayar",
+    "karat": "14 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "17 cm",
+      "19 cm",
+      "21 cm"
     ],
     "collection": "aurora",
     "gift": "evlilik-yildonumu",
-    "description": "Nova koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Burgu Zincir Bileklik · Rose Altın tonlarında, bileklik tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 4.9,
     "stock": 11,
     "sameDay": true,
-    "designs": []
+    "designs": [
+      "Bileklik"
+    ]
   },
   {
     "id": "LUN-0120",
-    "name": "Sedef Pırlanta Zincir",
+    "name": "Altın Örgü Zincir Kolye",
     "category": "zincir",
-    "material": "Pırlanta",
+    "material": "Altın",
     "brand": "nacre",
     "price": 41175,
     "originalPrice": 51469,
     "image": 11,
     "color": "Sarı Altın",
-    "karat": "14 Ayar",
+    "karat": "18 Ayar",
     "sizes": [
-      "Standart",
-      "Küçük",
-      "Büyük"
+      "42 cm",
+      "45 cm",
+      "50 cm"
     ],
     "collection": "verdant",
     "gift": "dugun",
-    "description": "Sedef koleksiyonunun özgün zincir tasarımı. Günlük şıklığa ve özel anlara eşlik eden özenle işlenmiş örnek mücevher.",
+    "description": "Altın Örgü Zincir Kolye · Sarı Altın tonlarında, örgü tasarım. Özel Lunera hediye kutusuyla sunulur.",
     "rating": 5.0,
     "stock": 12,
     "sameDay": false,
     "designs": [
-      "Örgü"
+      "Örgü",
+      "Kolye"
+    ]
+  },
+  {
+    "id": "LUN-0121",
+    "name": "Altın Erkek Tespih",
+    "category": "erkek",
+    "material": "Altın",
+    "brand": "lunera",
+    "price": 19250,
+    "originalPrice": 24062,
+    "image": 6,
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "aurora",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Tespih · Sarı Altın tonlarında, aksesuar tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.1,
+    "stock": 3,
+    "sameDay": true,
+    "designs": [
+      "Aksesuar",
+      "Tespih"
+    ]
+  },
+  {
+    "id": "LUN-0122",
+    "name": "Altın Erkek Yaka İğnesi",
+    "category": "erkek",
+    "material": "Altın",
+    "brand": "aurea",
+    "price": 6025,
+    "originalPrice": 6025,
+    "image": 6,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "verdant",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Yaka İğnesi · Sarı Altın tonlarında, aksesuar tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.2,
+    "stock": 4,
+    "sameDay": false,
+    "designs": [
+      "Aksesuar",
+      "Yaka İğnesi"
+    ]
+  },
+  {
+    "id": "LUN-0123",
+    "name": "Gümüş Erkek Halka Tek Küpe",
+    "category": "erkek",
+    "material": "Gümüş",
+    "brand": "velin",
+    "price": 7300,
+    "originalPrice": 7300,
+    "image": 6,
+    "color": "Gümüş",
+    "karat": "925 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "celeste",
+    "gift": "babalar-gunu",
+    "description": "Gümüş Erkek Halka Tek Küpe · Gümüş tonlarında, halka tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.3,
+    "stock": 5,
+    "sameDay": true,
+    "designs": [
+      "Halka",
+      "Küpe"
+    ]
+  },
+  {
+    "id": "LUN-0124",
+    "name": "Gümüş Erkek Plaka Kolye",
+    "category": "erkek",
+    "material": "Gümüş",
+    "brand": "solis",
+    "price": 23075,
+    "originalPrice": 28844,
+    "image": 6,
+    "color": "Gümüş",
+    "karat": "925 Ayar",
+    "sizes": [
+      "42 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "collection": "heritage",
+    "gift": "babalar-gunu",
+    "description": "Gümüş Erkek Plaka Kolye · Gümüş tonlarında, kolye tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.4,
+    "stock": 6,
+    "sameDay": false,
+    "designs": [
+      "Kolye"
+    ]
+  },
+  {
+    "id": "LUN-0125",
+    "name": "Altın Çocuk Kalp Yüzük",
+    "category": "cocuk",
+    "material": "Altın",
+    "brand": "nacre",
+    "price": 9850,
+    "originalPrice": 9850,
+    "image": 7,
+    "color": "Rose Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "Çocuk"
+    ],
+    "collection": "minimal",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Kalp Yüzük · Rose Altın tonlarında, yüzük tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.5,
+    "stock": 7,
+    "sameDay": true,
+    "designs": [
+      "Yüzük"
+    ]
+  },
+  {
+    "id": "LUN-0126",
+    "name": "Altın Çocuk Bebek İğnesi",
+    "category": "cocuk",
+    "material": "Altın",
+    "brand": "avira",
+    "price": 11125,
+    "originalPrice": 11125,
+    "image": 7,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "Çocuk"
+    ],
+    "collection": "royal",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Bebek İğnesi · Sarı Altın tonlarında, bebek i̇ğnesi tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.6,
+    "stock": 8,
+    "sameDay": false,
+    "designs": [
+      "Bebek İğnesi"
+    ]
+  },
+  {
+    "id": "LUN-0127",
+    "name": "Altın Çocuk Künye Bileklik",
+    "category": "cocuk",
+    "material": "Altın",
+    "brand": "orva",
+    "price": 26900,
+    "originalPrice": 33625,
+    "image": 7,
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "Çocuk"
+    ],
+    "collection": "monte",
+    "gift": "yenidogan",
+    "description": "Altın Çocuk Künye Bileklik · Sarı Altın tonlarında, kişiselleştirilmiş tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.7,
+    "stock": 9,
+    "sameDay": true,
+    "designs": [
+      "Kişiselleştirilmiş",
+      "Künye",
+      "Bileklik"
+    ]
+  },
+  {
+    "id": "LUN-0128",
+    "name": "Altın Erkek Zincir Kolye",
+    "category": "erkek",
+    "material": "Altın",
+    "brand": "mira",
+    "price": 13675,
+    "originalPrice": 13675,
+    "image": 6,
+    "color": "Sarı Altın",
+    "karat": "22 Ayar",
+    "sizes": [
+      "42 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "collection": "geometri",
+    "gift": "babalar-gunu",
+    "description": "Altın Erkek Zincir Kolye · Sarı Altın tonlarında, zincir tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.8,
+    "stock": 10,
+    "sameDay": true,
+    "designs": [
+      "Zincir",
+      "Erkek zincir",
+      "Kolye"
+    ]
+  },
+  {
+    "id": "LUN-0129",
+    "name": "Altın Helix Piercing Küpe",
+    "category": "kupe",
+    "material": "Altın",
+    "brand": "lunera",
+    "price": 14950,
+    "originalPrice": 14950,
+    "image": 2,
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "geometri",
+    "gift": "yeni-yil",
+    "description": "Altın Helix Piercing Küpe · Sarı Altın tonlarında, kıkırdak tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.9,
+    "stock": 11,
+    "sameDay": true,
+    "designs": [
+      "Kıkırdak",
+      "Helix"
+    ]
+  },
+  {
+    "id": "LUN-0130",
+    "name": "Altın Yıldız Tragus Küpe",
+    "category": "kupe",
+    "material": "Altın",
+    "brand": "aurea",
+    "price": 30725,
+    "originalPrice": 38406,
+    "image": 2,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "verdant",
+    "gift": "dogum-gunu",
+    "description": "Altın Yıldız Tragus Küpe · Sarı Altın tonlarında, kıkırdak tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 5.0,
+    "stock": 12,
+    "sameDay": false,
+    "designs": [
+      "Kıkırdak",
+      "Tragus"
+    ]
+  },
+  {
+    "id": "LUN-0131",
+    "name": "Pırlanta Yakut Yüzük",
+    "category": "yuzuk",
+    "material": "Pırlanta",
+    "brand": "aurea",
+    "price": 20200,
+    "originalPrice": 25250,
+    "image": 0,
+    "color": "Sarı Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "collection": "aurora",
+    "gift": "dogum-gunu",
+    "description": "Pırlanta Yakut Yüzük · Sarı Altın tonlarında, renkli taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.0,
+    "stock": 3,
+    "sameDay": true,
+    "designs": [
+      "Renkli taşlı"
+    ]
+  },
+  {
+    "id": "LUN-0132",
+    "name": "Pırlanta Yakut Kolye",
+    "category": "kolye",
+    "material": "Pırlanta",
+    "brand": "velin",
+    "price": 6975,
+    "originalPrice": 6975,
+    "image": 1,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "42 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "collection": "verdant",
+    "gift": "dogum-gunu",
+    "description": "Pırlanta Yakut Kolye · Sarı Altın tonlarında, renkli taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.1,
+    "stock": 4,
+    "sameDay": false,
+    "designs": [
+      "Renkli taşlı"
+    ]
+  },
+  {
+    "id": "LUN-0133",
+    "name": "Pırlanta Baget Kolye",
+    "category": "kolye",
+    "material": "Pırlanta",
+    "brand": "solis",
+    "price": 8250,
+    "originalPrice": 8250,
+    "image": 1,
+    "color": "Beyaz Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "42 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "collection": "celeste",
+    "gift": "evlilik-yildonumu",
+    "description": "Pırlanta Baget Kolye · Beyaz Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.2,
+    "stock": 5,
+    "sameDay": true,
+    "designs": [
+      "Baget"
+    ]
+  },
+  {
+    "id": "LUN-0134",
+    "name": "Pırlanta Baget Küpe",
+    "category": "kupe",
+    "material": "Pırlanta",
+    "brand": "nacre",
+    "price": 24025,
+    "originalPrice": 30031,
+    "image": 2,
+    "color": "Beyaz Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "heritage",
+    "gift": "dugun",
+    "description": "Pırlanta Baget Küpe · Beyaz Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.3,
+    "stock": 6,
+    "sameDay": false,
+    "designs": [
+      "Baget"
+    ]
+  },
+  {
+    "id": "LUN-0135",
+    "name": "Pırlanta Baget Bileklik",
+    "category": "bileklik",
+    "material": "Pırlanta",
+    "brand": "avira",
+    "price": 10800,
+    "originalPrice": 10800,
+    "image": 3,
+    "color": "Beyaz Altın",
+    "karat": "14 Ayar",
+    "sizes": [
+      "17 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "collection": "minimal",
+    "gift": "anneler-gunu",
+    "description": "Pırlanta Baget Bileklik · Beyaz Altın tonlarında, baget tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.4,
+    "stock": 7,
+    "sameDay": true,
+    "designs": [
+      "Baget"
+    ]
+  },
+  {
+    "id": "LUN-0136",
+    "name": "Pırlanta Yakut Küpe",
+    "category": "kupe",
+    "material": "Pırlanta",
+    "brand": "orva",
+    "price": 12075,
+    "originalPrice": 12075,
+    "image": 2,
+    "color": "Sarı Altın",
+    "karat": "18 Ayar",
+    "sizes": [
+      "Standart"
+    ],
+    "collection": "royal",
+    "gift": "sevgililer-gunu",
+    "description": "Pırlanta Yakut Küpe · Sarı Altın tonlarında, renkli taşlı tasarım. Özel Lunera hediye kutusuyla sunulur.",
+    "rating": 4.5,
+    "stock": 8,
+    "sameDay": false,
+    "designs": [
+      "Renkli taşlı"
     ]
   }
 ]

@@ -2,7 +2,7 @@
 const props = defineProps<{ index: number; label: string; productId?: string }>()
 const position = computed(() => {
   const id = props.productId
-  if (id && /^LUN-\d{4}$/.test(id) && Number(id.slice(4)) >= 1 && Number(id.slice(4)) <= 120) {
+  if (id && /^LUN-\d{4}$/.test(id) && Number(id.slice(4)) >= 1 && Number(id.slice(4)) <= 136) {
     return {
       backgroundImage: `url(/images/lunera-v2/${id}.webp)`,
       backgroundSize: 'contain',

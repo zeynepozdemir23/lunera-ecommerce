@@ -1,8 +1,8 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {catalogResponse,queryProducts,products} from '../server-api/catalog.ts'
-test('120 unique products, 12 categories and 8 brands',()=>{
- assert.equal(products.length,120);assert.equal(new Set(products.map(p=>p.id)).size,120)
+test('136 unique products, 12 categories and 8 brands',()=>{
+ assert.equal(products.length,136);assert.equal(new Set(products.map(p=>p.id)).size,136)
  assert.equal(catalogResponse('categories').body.data.length,12)
  assert.equal(catalogResponse('brands').body.data.length,8)
 })
