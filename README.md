@@ -37,7 +37,7 @@ Node.js 22.12+ (Node 24 LTS önerilir), npm ve Git kurulu olmalıdır.
 ```text
 components/atoms/       15 atom
 components/molecules/   13 molecule
-components/organisms/   14 organism
+components/organisms/   15 organism
 layouts/                4 template
 pages/                  37 Vue rota dosyası
 stores/                 6 Pinia store
@@ -61,7 +61,7 @@ docs/                   rapor ve demo videosu çekim planı
 | CSR | /sepet, /odeme, /siparis-onayi, /giris, /kayit, /sifre-sifirlama, /favoriler, /hesabim, /hesabim/adresler, /hesabim/siparisler, /hesabim/siparisler/[id], /hesabim/yorumlar | Kullanıcıya özel kayıtlar |
 | Sistem | error.vue | 404 ve genel hata ekranı |
 
-Tüm 120 ürün, 12 kategori, altın/pırlanta malzeme seçkileri, hediye günleri, 8 marka ve 8 koleksiyon dinamik rotalarla erişilebilir. Alt kategoriler URL'deki design ve material sorgularıyla çalışır. Footer bilgi sayfaları ayrı slug içerikleriyle açılır. Site haritası tüm başlıca bağlantıları listeler.
+Tüm 136 ürün, 12 kategori, altın/pırlanta malzeme seçkileri, hediye günleri, 8 marka ve 8 koleksiyon dinamik rotalarla erişilebilir. Alt kategoriler URL'deki design ve material sorgularıyla çalışır. Footer bilgi sayfaları ayrı slug içerikleriyle açılır. Site haritası tüm başlıca bağlantıları listeler.
 
 ## API
 Express GET uçları. yanıt `{data, total?, page?, pages?, message?}`.
@@ -81,7 +81,7 @@ Express GET uçları. yanıt `{data, total?, page?, pages?, message?}`.
 - /api/filters
 - /api/locations
 
-Web uygulaması /api/catalog/ aracılığıyla Express'e ulaşır. Express devre dışıyken üretim ve önizleme için aynı yerel katalog fonksiyonu yedek olarak çalışır. 218 HTML rotası ve 120 ürün detay sayfası üretilir. statik çıktı da katalog filtrelerine örnek veriyle erişebilir. gerçek SSR için `npm run build` + Node sunucusu kullanılmalıdır.
+Web uygulaması /api/catalog/ aracılığıyla Express'e ulaşır. Express devre dışıyken üretim ve önizleme için aynı yerel katalog fonksiyonu yedek olarak çalışır. 234 HTML rotası ve 136 ürün detay sayfası üretilir. Statik çıktı da katalog filtrelerine örnek veriyle erişebilir. Gerçek SSR için `npm run build` + Node sunucusu kullanılmalıdır.
 
 ## Doğrulama
 ```bash
@@ -108,3 +108,14 @@ Windows üzerinde test üyeliği Firebase Authentication panelinde, demo sipari�
 
 ### Hızlı statik önizleme
 Generate sonrası `npm run preview:static` ile http://localhost:4173. Ayrı statik demo arşivi varsa onu çıkarıp `node serve.mjs public` çalıştırın. paket kurulumu gerekmez. Statik demo Express/Firebase sunucu işlevlerini canlı kullanmaz. teslim için Nuxt kaynak arşivini kullanın.
+
+
+## 21 Aralık · Kış vitrini
+
+Masaüstünde açılır menü, mobilde genişletilebilir kategori listesi kullanılır. Menü verileri utils/shopMenu.ts dosyasındadır. Monte Zincir ve Geometri, Lunera'nın özgün koleksiyonlarıdır. Ürün görselleri ve sezon görselleri yapay zekâyla üretilmiştir. Ürün galerisi aynı fotoğrafın üç farklı görünümünü sunar. Önceden kaydedilmiş sepet ve siparişlerde eski ürün adları görünebilir.
+
+[Video çekim sırası](docs/DEMO-VIDEO-PLANI.md)
+
+## 22 Aralık · Menü ve hesap akışı
+
+On ana başlığın her birinde alt seçenekler bulunur. Yılbaşı ve Geometri bağlantıları ürün türünü ilgili hediye veya koleksiyon filtresiyle birleştirir. Mobil ve masaüstü aramaları aynı öneri sorgusunu kullanır. Hesap yerleşimi menüyü AccountSidebar bileşenine bırakır. Ödeme sırasında giriş veya üyelik tamamlandığında hesap verileri yüklendikten sonra ödeme adımına dönülür. Demo bilgilerini doldurma düğmesi yalnızca yerel modda görünür.

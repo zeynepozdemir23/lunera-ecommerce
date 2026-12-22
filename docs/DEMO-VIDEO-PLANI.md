@@ -1,14 +1,15 @@
-# 3–5 dakikalık demo videosu çekim planı
+# Lunera · 4 dakika 40 saniyelik çekim planı
 
-Video henüz çekilmemiştir. Kendi bilgisayarında OBS Studio veya Windows Ekran Alıntısı / Xbox Game Bar ile kaydedebilirsin.
+Çekimden önce Lunera ve Atasay’ı yan yana aç. VS Code’da aşağıdaki dosyaları sekmelerde hazır tut. Gizli yapılandırmayı ve kişisel bilgileri ekrana getirme. Önceden açtığın test hesabını kullan. Demo kartı doldur düğmesi dışında ödeme bilgisi girme.
 
-- 0:00–0:30: Atasay ana menüsünü, Lunera ana sayfasını yan yana aç. Özgün marka ve görselleri, işlevsel kapsamı açıkla.
-- 0:30–1:10: Altın/Pırlanta menüsü, alt kategori; malzeme/ayar/fiyat filtrelerini seç; sıralama ve sayfalama göster. Arama kutusuna "kolye" yaz.
-- 1:10–1:45: Ürün detayında ölçü seç, favoriye ekle, yakınlaştır ve hızlı önizleme aç. Sepete 2 adet ekleyip mini sepeti göster.
-- 1:45–2:10: Sepet sayfası, adet değiştir, LUNERA10 kuponunu uygula.
-- 2:10–3:10: demo@lunera.test / Demo1234 ile giriş yap. Demo adresini seç veya yeni adres ekle. Kargo seç, demo kartını doldur, demo koşullarını onayla, sipariş oluştur.
-- 3:10–3:40: Siparişlerim → sipariş detayı → dijital sertifika LUN-0001. Favoriler ve adres modalı.
-- 3:40–4:15: Telefon genişliğinde mobil menü ve filtre çekmecesi, 404 ekranı; terminalde npm test ve npm run typecheck.
-- 4:15–4:45: Klasörler, routeRules, Pinia, Express ve Firebase konfigürasyonu; AGENTS.md ve AI-LOG.md; bilinen eksikler.
+| Süre | Ekranda göster | Kodda göster ve anlat |
+| --- | --- | --- |
+| 0.00–0.35 | İki sitenin üst menüsünü, yılbaşı görsellerini ve Erkek menüsünü karşılaştır. | Lunera’nın özgün görselleri ve koleksiyon adlarını kullandığını anlat. |
+| 0.35–1.10 | Erkek → Gümüş Erkek Yüzük seç. | utils/shopMenu.ts içindeki erkek seçenekleri, components/organisms/SiteHeader.vue ve mobil GlobalOverlays.vue içinde aynı listeden geliyor. stores/catalog.ts içindeki load metodu koleksiyonları alıyor. layouts/default.vue başlığı sayfaya ekliyor. |
+| 1.10–1.50 | Aramaya erkek yüzük yaz. Fiyatı artan sırala, bir ürüne gir. | components/molecules/SearchBar.vue aramayı emit ile gönderiyor. SiteHeader.vue arama sayfasına gidiyor. pages/arama.vue, CatalogListing.vue üzerinden sonuçları gösteriyor. server-api/catalog.ts içinde queryProducts kelimeleri eşliyor. |
+| 1.50–2.25 | Ürünü büyüt, ölçü seç, favoriye ve sepete ekle. | components/organisms/ProductDetail.vue içinde useFavoritesStore ve useCart çağrılarını göster. composables/useCart.ts sepeti güncelleyip çekmeceyi açıyor. |
+| 2.25–3.05 | Sepette adedi değiştir, LUNERA10 uygula. | stores/cart.ts içinde items, update ve total değerlerini göster. components/molecules/CartLine.vue miktarı üst bileşene iletiyor. pages/sepet.vue bu olayı cart.update ile bağlıyor. Aynı molekül mini sepette de kullanılıyor. |
+| 3.05–4.00 | Test hesabında teslimat adresi, kargo, demo ödeme, onay ve sipariş detayını göster. | layouts/checkout.vue, pages/odeme/index.vue içindeki finish ve stores/account.ts içindeki saveOrder bağlantısını göster. plugins/firebase.client.ts yapılandırmaya göre yerel kayıt veya Firestore kullanıyor. |
+| 4.00–4.40 | Mobil menüde Çocuk bölümünü ve filtre çekmecesini göster. | Örnek olarak AI-LOG.md içinde boş kategori sorununun nasıl tespit edildiğini ve hangi değişikliği kendin doğruladığını anlat. |
 
-Gerçek ödeme bilgisi veya API anahtarı göstermeyin. Videoyu öğretim üyesine özel olarak iletin.
+Kayıttan önce anlatımı kendi cümlelerinle prova et. Terminal testlerini videoya ekleme zorunluluğu yok. Firebase açıkken yalnızca Firebase’de kayıtlı bir test hesabını kullan.

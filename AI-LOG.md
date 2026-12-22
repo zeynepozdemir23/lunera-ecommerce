@@ -35,3 +35,16 @@ Tarih: 19 Aralık 2026. Araç: ChatGPT/Codex agentic coding, terminal, Vue derle
 | 23 | Temiz kurulumda site açılıyor mu | Bağımlılıkları ve .env dosyasını dışarıda bırakan kopyalama adımları | Ayrı klasörde kurulum yapıldı ve ana sayfa açıldı. |
 | 24 | npm audit uyarılarını incele | Zorlamasız npm audit fix önerisi | Bulgu sayısı 20’den 21’e çıktı. Tip kontrolü başarısız oldu. Bu işlem güvenlik sorunlarını çözmedi. |
 | 25 | TS2321 hatasını gider | Katalog isteğinde ofetch ve açık yanıt tipi | Öğrenci dosyayı değiştirdi. Testler, tip kontrolü, build, generate ve bağlantı taraması geçti. |
+
+
+## 21 Aralık 2026 · Kategori ve vitrin güncellemesi
+
+- İstek — Referanstaki her başlık kendi seçeneklerini açsın. Özellikle erkek ürünlerine erişim düzelsin. Sunumda kod ile arayüz birlikte gösterilsin.
+- ChatGPT ve Codex — Gönderilen ZIP üzerinde menü, ürün sorguları, kategori sayfaları, vitrin ve demo teslimat seçenekleri güncellendi. Mevcut ürün kodları korundu. ImageGen ile iki kampanya görseli ve 16 yeni ürün görseli oluşturuldu.
+- Kontrol — İlk sayfa üretiminde yılbaşı alanının tekrarı görüldü ve giderildi. Alt bağlantıların veri döndürmesi katalog sorgularıyla kontrol edildi. Güncel sürümde tarayıcı etkileşimleri ve gerçek Firebase bağlantısı ayrıca doğrulanmadı.
+
+## 22 Aralık 2026 · Son kaynak incelemesi
+
+- İstek — Video kaydından önce proje eksiklerini gidermek. Gönderim kullanıcıya bırakıldı.
+- Codex — Yılbaşı ve Geometri alt menüleri, mobil arama önerileri, filtre kapsamı, hesap menüsü, misafir verilerinin aktarımı, ödeme yönlendirmesi ve form doğrulaması güncellendi.
+- Doğrulama — Yerel Pinia denemesinde kupon, misafir favorileri ve hesap değişimi kontrol edildi. Üretim sunucusunda menü ve ürün rotaları sorgulandı. Bu kontroller canlı Firebase yazımını veya tarayıcıdaki görsel düzeni doğrulamaz.
